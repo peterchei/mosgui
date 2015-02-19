@@ -30,6 +30,16 @@ namespace MOS
             new WorkflowWindow().Show();
         }
 
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            new MOS.AllocationManagementWindow().Show();
+        }
+
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            new TaskStationWindow().Show();
+        }
+
  
 
 
