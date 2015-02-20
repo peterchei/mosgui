@@ -8,7 +8,7 @@ using MOS.Domain;
 using System.Windows.Data;
 
 
-namespace MOS.DataGrid
+namespace MOS
 {
 
     public class WorkflowGridModel

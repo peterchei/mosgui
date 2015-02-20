@@ -52,8 +52,16 @@ namespace MOS.Domain
     {
         AGENT, PRINCIPAL, MIXED
     }
-    
 
+
+    class AveragePriceGroup
+    {
+        private long averagePriceGroupId;
+        private string groupingKey;
+        private double averagePrice;
+        private long quantity;
+
+    }
     class Order
     {
         private long orderId;
@@ -62,7 +70,7 @@ namespace MOS.Domain
         private long exchangeId;
         private long instrumentId;
         private long quantity;
-        private long price;
+        private double price;
         private OrderStatus status;
         private int tradeDate;
         private int settleDate;        

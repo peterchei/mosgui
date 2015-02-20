@@ -22,7 +22,7 @@
         <Button Content="Task Station" HorizontalAlignment="Left" VerticalAlignment="Top" Width="100" Height="100" Grid.Column="2" Click="Button_Click_1" />
         <Button Content="Portfolio &#xD;&#xA;Management" HorizontalAlignment="Left" Margin="0,1,0,0" VerticalAlignment="Top" Width="100" Height="100" RenderTransformOrigin="0.231,0.5" Grid.Row="1" Grid.Column="1"/>
         <Button Content="Enquiry" HorizontalAlignment="Left" Height="100" VerticalAlignment="Top" Width="100" Grid.Column="3" Click="Button_Click_2"/>
-        <Button Content="Reports" HorizontalAlignment="Left" Height="100" Margin="1,1,0,0" VerticalAlignment="Top" Width="100" Grid.Column="2" Grid.Row="1" Click="Button_Click"/>
+        <Button Content="Allocation &#xD;&#xA;Management" HorizontalAlignment="Left" Height="100" Margin="1,1,0,0" VerticalAlignment="Top" Width="100" Grid.Column="2" Grid.Row="1" Click="Button_Click"/>
         <Button Content="Trade Bookings" HorizontalAlignment="Left" Height="100" VerticalAlignment="Top" Width="100" Grid.Column="3" Margin="0,0,0,0" Grid.Row="1"/>
         <Button Content="Execution &#xD;&#xA;Management" HorizontalAlignment="Left" Height="100" VerticalAlignment="Top" Width="100" Grid.Column="4" Margin="1,0,0,0" Click="Button_Click_3"/>
 
