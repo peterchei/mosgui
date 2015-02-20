@@ -5,15 +5,15 @@
 
 
 
-    <Grid Background="LightSteelBlue">
+    <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="180*" />
             <ColumnDefinition Width="220"/>
             <ColumnDefinition Width="203*"/>
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
-            <RowDefinition Height="Auto" MinHeight="50" />
-            <RowDefinition Height="195"/>
+            <RowDefinition Height="Auto" MinHeight="40" />
+            <RowDefinition Height="205"/>
             <RowDefinition Height="5" />
             <RowDefinition />
         </Grid.RowDefinitions>
@@ -36,11 +36,11 @@
         <Label Content="Book" HorizontalAlignment="Left" Margin="10,100,0,0" VerticalAlignment="Top" RenderTransformOrigin="0,2.2" Height="25" Width="40" Grid.Row="1"/>
         <Label Content="RIC" HorizontalAlignment="Left" Margin="10,130,0,0" VerticalAlignment="Top" RenderTransformOrigin="0,2.2" Height="25" Width="40" Grid.Row="1"/>
         <Label Content="Quick Filter" HorizontalAlignment="Left" Margin="11,15,0,0" VerticalAlignment="Top" Height="25" Width="74"/>
-        <ComboBox Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="120,14,0,0" VerticalAlignment="Top" Width="410" Height="21"/>
+        <ComboBox Margin="120,14,0,0" VerticalAlignment="Top" Height="21" HorizontalAlignment="Left" Width="235"/>
         <Label Content="Settle Currency" Grid.Column="1" HorizontalAlignment="Left" Margin="20,70,0,0" Grid.Row="1" VerticalAlignment="Top" Height="25" Width="96"/>
         <Label Content="Trade Currency" Grid.Column="1" HorizontalAlignment="Left" Margin="20,40,0,0" Grid.Row="1" VerticalAlignment="Top" Height="30" Width="96"/>
-        <Label Content="Flow Type" Grid.Column="1" HorizontalAlignment="Left" Margin="20,10,0,0" Grid.Row="1" VerticalAlignment="Top" RenderTransformOrigin="0.625,3.4" Height="25"/>
-        <Label Content="Country" Grid.Column="1" HorizontalAlignment="Left" Margin="20,100,0,0" Grid.Row="1" VerticalAlignment="Top" RenderTransformOrigin="0.625,3.4" Height="25" />
+        <Label Content="Flow Type" Grid.Column="1" HorizontalAlignment="Left" Margin="20,10,0,0" Grid.Row="1" VerticalAlignment="Top" RenderTransformOrigin="0.625,3.4" Height="25" Width="67"/>
+        <Label Content="Country" Grid.Column="1" HorizontalAlignment="Left" Margin="20,100,0,0" Grid.Row="1" VerticalAlignment="Top" RenderTransformOrigin="0.625,3.4" Height="25" Width="55" />
         <Label Content="Settle Date" Grid.Column="2" HorizontalAlignment="Left" Margin="15,40,0,0" Grid.Row="1" VerticalAlignment="Top" Height="25" Width="72"/>
         <Label Content="Trade Date" Grid.Column="2" HorizontalAlignment="Left" Margin="15,10,0,0" Grid.Row="1" VerticalAlignment="Top" Height="25" Width="72"/>
         <ComboBox Margin="120,130,0,0" VerticalAlignment="Top" Grid.Column="1" Height="21" Grid.Row="1" HorizontalAlignment="Left" Width="75"/>

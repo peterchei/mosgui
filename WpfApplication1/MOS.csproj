@@ -69,6 +69,9 @@
       <SubType>Designer</SubType>
     </ApplicationDefinition>
     <Compile Include="Domain\DomainObject.cs" />
+    <Compile Include="View\TradeEnquiryWindow.xaml.cs">
+      <DependentUpon>TradeEnquiryWindow.xaml</DependentUpon>
+    </Compile>
     <Compile Include="View\AllocationManagementWindow.xaml.cs">
       <DependentUpon>AllocationManagementWindow.xaml</DependentUpon>
     </Compile>
@@ -82,6 +85,13 @@
     <Compile Include="View\WorkflowWindow.xaml.cs">
       <DependentUpon>WorkflowWindow.xaml</DependentUpon>
     </Compile>
+    <Compile Include="View\ExecutionManagementWindow.xaml.cs">
+      <DependentUpon>ExecutionManagementWindow.xaml</DependentUpon>
+    </Compile>
+    <Page Include="View\TradeEnquiryWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="View\AllocationManagementWindow.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
@@ -107,6 +117,10 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="View\WorkflowWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\ExecutionManagementWindow.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

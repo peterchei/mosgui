@@ -47,6 +47,11 @@ namespace MOS.Domain
     {
         New, Amend, Cancel
     }
+
+    enum Capacity
+    {
+        AGENT, PRINCIPAL, MIXED
+    }
     
 
     class Order
@@ -68,6 +73,7 @@ namespace MOS.Domain
         
     }
 
+    
     class Fill
     {
         private long fillId;
@@ -77,6 +83,7 @@ namespace MOS.Domain
         private double executedPrice;
         private FillStatus status;
         private bool isOffMarket;
+        private Capacity capacity;
         
 
     }

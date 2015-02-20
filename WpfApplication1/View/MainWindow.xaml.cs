@@ -32,12 +32,22 @@ namespace MOS
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {
-            new MOS.AllocationManagementWindow().Show();
+            new AllocationManagementWindow().Show();
         }
 
         private void Button_Click_1(object sender, RoutedEventArgs e)
         {
             new TaskStationWindow().Show();
+        }
+
+        private void Button_Click_2(object sender, RoutedEventArgs e)
+        {
+            new TradeEnquiryWindow().Show();
+        }
+
+        private void Button_Click_3(object sender, RoutedEventArgs e)
+        {
+            new ExecutionManagementWindow().Show();
         }
 
  
