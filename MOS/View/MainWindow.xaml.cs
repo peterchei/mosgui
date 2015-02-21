@@ -50,6 +50,18 @@ namespace MOS
             new ExecutionManagementWindow().Show();
         }
 
+        private void Button_Click_4(object sender, RoutedEventArgs e)
+        {
+
+            new View.TestWindow().Show();
+            //Console.WriteLine(new MOS.MOSServiceRef.MyServiceClient().getString());
+            //MOS.MOSServiceRef.order od = new MOS.MOSServiceRef.MyServiceClient().getOrder();
+
+
+
+            
+        }
+
  
 
 

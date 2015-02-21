@@ -23,5 +23,10 @@ namespace MOS
         {
             InitializeComponent();
         }
+
+        private void counterPartyFinderButton_Click(object sender, RoutedEventArgs e)
+        {
+            new MOS.View.CounterPartyFinderWindow().ShowDialog();
+        }
     }
 }

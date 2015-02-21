@@ -7,17 +7,17 @@
 
     <Grid>
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="180*" />
-            <ColumnDefinition Width="220"/>
-            <ColumnDefinition Width="203*"/>
+            <ColumnDefinition Width="260*" />
+            <ColumnDefinition Width="215"/>
+            <ColumnDefinition Width="511*"/>
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto" MinHeight="40" />
-            <RowDefinition Height="205"/>
-            <RowDefinition Height="5" />
+            <RowDefinition Height="190"/>
+            <RowDefinition Height="10" />
             <RowDefinition />
         </Grid.RowDefinitions>
-        <GridSplitter Grid.Row="2" HorizontalAlignment="Stretch" Grid.ColumnSpan="3" />
+        <GridSplitter Grid.Row="2" HorizontalAlignment="Stretch" Grid.ColumnSpan="3" Margin="0,0,0,5" />
         <ComboBox Margin="120,10,5,0" VerticalAlignment="Top" Height="21" Grid.Row="1"/>
 
 
@@ -36,7 +36,7 @@
         <Label Content="Book" HorizontalAlignment="Left" Margin="10,100,0,0" VerticalAlignment="Top" RenderTransformOrigin="0,2.2" Height="25" Width="40" Grid.Row="1"/>
         <Label Content="RIC" HorizontalAlignment="Left" Margin="10,130,0,0" VerticalAlignment="Top" RenderTransformOrigin="0,2.2" Height="25" Width="40" Grid.Row="1"/>
         <Label Content="Quick Filter" HorizontalAlignment="Left" Margin="11,15,0,0" VerticalAlignment="Top" Height="25" Width="74"/>
-        <ComboBox Margin="120,14,0,0" VerticalAlignment="Top" Height="21" HorizontalAlignment="Left" Width="235"/>
+        <ComboBox Margin="120,14,5,0" VerticalAlignment="Top" Height="21"/>
         <Label Content="Settle Currency" Grid.Column="1" HorizontalAlignment="Left" Margin="20,70,0,0" Grid.Row="1" VerticalAlignment="Top" Height="25" Width="96"/>
         <Label Content="Trade Currency" Grid.Column="1" HorizontalAlignment="Left" Margin="20,40,0,0" Grid.Row="1" VerticalAlignment="Top" Height="30" Width="96"/>
         <Label Content="Flow Type" Grid.Column="1" HorizontalAlignment="Left" Margin="20,10,0,0" Grid.Row="1" VerticalAlignment="Top" RenderTransformOrigin="0.625,3.4" Height="25" Width="67"/>

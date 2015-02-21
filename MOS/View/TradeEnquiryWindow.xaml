@@ -41,7 +41,7 @@
         <TextBox HorizontalAlignment="Left" Height="23" Margin="91,108,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
         <Label Content="MO Ref ID" HorizontalAlignment="Left" Margin="10,134,0,0" VerticalAlignment="Top" Height="25" Width="68"/>
         <TextBox HorizontalAlignment="Left" Height="23" Margin="91,134,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
-        <Button Content="..." HorizontalAlignment="Left" Margin="191,164,0,0" VerticalAlignment="Top" Width="20" Height="20"/>
+        <Button x:Name="counterPartyFinderButton" Content="..." HorizontalAlignment="Left" Margin="191,164,0,0" VerticalAlignment="Top" Width="20" Height="20" Click="counterPartyFinderButton_Click"/>
         <Button Content="..." HorizontalAlignment="Left" Margin="191,191,0,0" VerticalAlignment="Top" Width="20" Height="20"/>
         <GroupBox Header="Trade Date" HorizontalAlignment="Left" Height="50" Margin="4,3,0,0" VerticalAlignment="Top" Width="276">
             <WrapPanel>
