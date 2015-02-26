@@ -23,5 +23,10 @@ namespace MOS
         {
             InitializeComponent();
         }
+
+        private void Label_MouseDoubleClick(object sender, MouseButtonEventArgs e)
+        {
+            new View.SubAccountSelectionWindow().ShowDialog();
+        }
     }
 }

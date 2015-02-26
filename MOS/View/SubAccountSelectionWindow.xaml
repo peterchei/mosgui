@@ -1,0 +1,19 @@
+﻿<Window x:Class="MOS.View.SubAccountSelectionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SubAccountSelectionWindow" Height="327" Width="444">
+    <Grid>
+        <TabControl>
+            <TabItem Header="Sub Accounts">
+                <Grid Background="#FFE5E5E5"/>
+            </TabItem>
+            <TabItem Header="Linked Accounts">
+                <Grid Background="#FFE5E5E5"/>
+            </TabItem>
+            <TabItem Header="Free Accounts">
+                <Grid Background="#FFE5E5E5"/>
+            </TabItem>
+        </TabControl>
+
+    </Grid>
+</Window>

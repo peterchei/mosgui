@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 using System.ComponentModel;
 using MOS.Domain;
 using System.Windows.Data;
+using System.Threading;
 
 
 namespace MOS
@@ -19,6 +20,7 @@ namespace MOS
 
         public WorkflowGridModel()
         {
+        
             List<Order> orders = new List<Order>
                                  {
                                      new Order(),

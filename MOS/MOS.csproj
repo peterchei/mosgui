@@ -79,8 +79,16 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Reference.svcmap</DependentUpon>
     </Compile>
+    <Compile Include="Service References\ServiceReference1\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
     <Compile Include="View\CounterPartyFinderWindow.xaml.cs">
       <DependentUpon>CounterPartyFinderWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\SubAccountSelectionWindow.xaml.cs">
+      <DependentUpon>SubAccountSelectionWindow.xaml</DependentUpon>
     </Compile>
     <Compile Include="View\TradeEnquiryWindow.xaml.cs">
       <DependentUpon>TradeEnquiryWindow.xaml</DependentUpon>
@@ -102,6 +110,10 @@
       <DependentUpon>ExecutionManagementWindow.xaml</DependentUpon>
     </Compile>
     <Page Include="View\CounterPartyFinderWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\SubAccountSelectionWindow.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -172,6 +184,13 @@
       <SubType>Designer</SubType>
     </None>
     <None Include="Service References\MOSServiceRef\MyServiceImplService.wsdl" />
+    <None Include="Service References\ServiceReference1\MOS.ServiceReference1.order.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceReference1\myService.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\ServiceReference1\MyServiceImplService.wsdl" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
@@ -201,6 +220,7 @@
   </ItemGroup>
   <ItemGroup>
     <WCFMetadataStorage Include="Service References\MOSServiceRef\" />
+    <WCFMetadataStorage Include="Service References\ServiceReference1\" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Service References\MOSServiceRef\configuration91.svcinfo" />
@@ -210,6 +230,18 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Service References\MOSServiceRef\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\ServiceReference1\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\ServiceReference1\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\ServiceReference1\Reference.svcmap">
       <Generator>WCF Proxy Generator</Generator>
       <LastGenOutput>Reference.cs</LastGenOutput>
     </None>

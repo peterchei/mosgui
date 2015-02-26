@@ -55,11 +55,7 @@ namespace MOS
 
             new View.TestWindow().Show();
             //Console.WriteLine(new MOS.MOSServiceRef.MyServiceClient().getString());
-            //MOS.MOSServiceRef.order od = new MOS.MOSServiceRef.MyServiceClient().getOrder();
-
-
-
-            
+            //MOS.MOSServiceRef.order od = new MOS.MOSServiceRef.MyServiceClient().getOrder();            
         }
 
  

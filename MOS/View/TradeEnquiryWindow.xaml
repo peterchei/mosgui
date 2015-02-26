@@ -32,15 +32,15 @@
         <Label Content="Instrument" HorizontalAlignment="Left" Margin="10,188,0,0" VerticalAlignment="Top" Height="25" Width="72"/>
         <ComboBox Margin="91,322,0,0" VerticalAlignment="Top" HorizontalAlignment="Left" Width="120" Height="21"/>
         <Label Content="Country" HorizontalAlignment="Left" Margin="10,318,0,0" VerticalAlignment="Top" Height="25" Width="55"/>
-        <TextBox HorizontalAlignment="Left" Height="23" Margin="91,190,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="94"/>
+        <TextBox HorizontalAlignment="Left" Height="23" Margin="91,190,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="94"/>
         <Label Content="Client" HorizontalAlignment="Left" Margin="10,161,0,0" VerticalAlignment="Top" Height="25" Width="43"/>
-        <TextBox HorizontalAlignment="Left" Height="23" Margin="91,163,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="94"/>
+        <TextBox HorizontalAlignment="Left" Height="23" Margin="91,163,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="94"/>
         <Label Content="Quantity" HorizontalAlignment="Left" Margin="10,214,0,0" VerticalAlignment="Top" Height="25" Width="59"/>
-        <TextBox HorizontalAlignment="Left" Height="23" Margin="91,216,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+        <TextBox HorizontalAlignment="Left" Height="23" Margin="91,216,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
         <Label Content="FO Ref ID" HorizontalAlignment="Left" Margin="10,108,0,0" VerticalAlignment="Top" Height="25" Width="63"/>
-        <TextBox HorizontalAlignment="Left" Height="23" Margin="91,108,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+        <TextBox HorizontalAlignment="Left" Height="23" Margin="91,108,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
         <Label Content="MO Ref ID" HorizontalAlignment="Left" Margin="10,134,0,0" VerticalAlignment="Top" Height="25" Width="68"/>
-        <TextBox HorizontalAlignment="Left" Height="23" Margin="91,134,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
+        <TextBox HorizontalAlignment="Left" Height="23" Margin="91,134,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
         <Button x:Name="counterPartyFinderButton" Content="..." HorizontalAlignment="Left" Margin="191,164,0,0" VerticalAlignment="Top" Width="20" Height="20" Click="counterPartyFinderButton_Click"/>
         <Button Content="..." HorizontalAlignment="Left" Margin="191,191,0,0" VerticalAlignment="Top" Width="20" Height="20"/>
         <GroupBox Header="Trade Date" HorizontalAlignment="Left" Height="50" Margin="4,3,0,0" VerticalAlignment="Top" Width="276">
