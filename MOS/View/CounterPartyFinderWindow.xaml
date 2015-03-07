@@ -11,8 +11,8 @@
             <RowDefinition Height="10"/>
             <RowDefinition/>
         </Grid.RowDefinitions>
-        <TextBox HorizontalAlignment="Left" Height="23" Margin="111,17,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="124" Grid.Row="1"/>
-        <TextBox HorizontalAlignment="Left" Height="23" Margin="111,43,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="124" Grid.Row="1"/>
+        <TextBox HorizontalAlignment="Left" Height="23" Margin="111,17,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="124" Grid.Row="1"/>
+        <TextBox HorizontalAlignment="Left" Height="23" Margin="111,43,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="124" Grid.Row="1"/>
         <Label Content="Client ID" HorizontalAlignment="Left" Margin="2,15,0,0" VerticalAlignment="Top" Height="25" Width="58" Grid.Row="1"/>
         <Label Content="Short Name Like" HorizontalAlignment="Left" Margin="2,40,0,0" VerticalAlignment="Top" Height="25" Width="104" Grid.Row="1"/>
         <ComboBox HorizontalAlignment="Left" Margin="111,92,0,0" VerticalAlignment="Top" Width="124" Height="21" Grid.Row="1">
@@ -23,7 +23,7 @@
         <Button Content="Search" HorizontalAlignment="Left" Margin="25,151,0,0" VerticalAlignment="Top" Width="75" Grid.Row="1" Height="19"/>
         <Button Content="Cancel" HorizontalAlignment="Left" Margin="110,150,0,0" VerticalAlignment="Top" Width="75" RenderTransformOrigin="1.467,0.474" Grid.Row="1" Height="19"/>
         <Label Content="External Ref Like" HorizontalAlignment="Left" Margin="2,66,0,0" VerticalAlignment="Top" Height="25" Width="104" Grid.Row="1"/>
-        <TextBox HorizontalAlignment="Left" Height="23" Margin="111,68,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="124" Grid.Row="1"/>
+        <TextBox HorizontalAlignment="Left" Height="23" Margin="111,68,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="124" Grid.Row="1"/>
         <Label Content="Role" HorizontalAlignment="Left" Margin="5,90,0,0" VerticalAlignment="Top" Height="25" Width="104" Grid.Row="1"/>
 
     </Grid>

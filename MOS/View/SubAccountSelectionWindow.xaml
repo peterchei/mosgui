@@ -10,7 +10,7 @@
             <TabItem Header="Linked Accounts">
                 <Grid Background="#FFE5E5E5"/>
             </TabItem>
-            <TabItem Header="Free Accounts">
+            <TabItem Header="Free Form Accounts">
                 <Grid Background="#FFE5E5E5"/>
             </TabItem>
         </TabControl>
