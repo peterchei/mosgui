@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://web.mos.com/" targetNamespace="http://web.mos.com/" version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="serviceRequest">
+    <xs:sequence />
+  </xs:complexType>
+  <xs:complexType name="order">
+    <xs:sequence>
+      <xs:element name="averagePrcGrpId" type="xs:long" />
+      <xs:element name="bookId" type="xs:long" />
+      <xs:element minOccurs="0" name="capacity" type="tns:capacity" />
+      <xs:element name="clientId" type="xs:long" />
+      <xs:element minOccurs="0" name="commission" type="xs:decimal" />
+      <xs:element minOccurs="0" name="commissionType" type="tns:commissionType" />
+      <xs:element minOccurs="0" name="currency" type="xs:string" />
+      <xs:element name="exchangeId" type="xs:long" />
+      <xs:element minOccurs="0" name="executionCountry" type="xs:string" />
+      <xs:element minOccurs="0" name="executionRegion" type="xs:string" />
+      <xs:element minOccurs="0" name="flowType" type="tns:flowType" />
+      <xs:element minOccurs="0" name="foOrderRef" type="xs:string" />
+      <xs:element minOccurs="0" name="frontOfficeComment" type="xs:decimal" />
+      <xs:element minOccurs="0" name="fxDirection" type="xs:string" />
+      <xs:element minOccurs="0" name="fxRate" type="xs:decimal" />
+      <xs:element name="instrumentId" type="xs:long" />
+      <xs:element minOccurs="0" name="moComment" type="xs:string" />
+      <xs:element name="orderId" type="xs:long" />
+      <xs:element minOccurs="0" name="orderStatus" type="tns:orderStatus" />
+      <xs:element name="portfolioId" type="xs:long" />
+      <xs:element minOccurs="0" name="quantity" type="xs:decimal" />
+      <xs:element minOccurs="0" name="salesId" type="xs:string" />
+      <xs:element minOccurs="0" name="settleConversion" type="xs:string" />
+      <xs:element minOccurs="0" name="settleCurrency" type="xs:string" />
+      <xs:element name="settleDate" type="xs:int" />
+      <xs:element minOccurs="0" name="side" type="tns:side" />
+      <xs:element name="tradeDate" type="xs:int" />
+      <xs:element minOccurs="0" name="traderId" type="xs:string" />
+      <xs:element name="version" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:simpleType name="capacity">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Agency" />
+      <xs:enumeration value="Principal" />
+      <xs:enumeration value="Mixed" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="commissionType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="BPS" />
+      <xs:enumeration value="CPS" />
+      <xs:enumeration value="FLAT" />
+      <xs:enumeration value="PERCENT" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="flowType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="SS" />
+      <xs:enumeration value="PT" />
+      <xs:enumeration value="DMA" />
+      <xs:enumeration value="ATS" />
+      <xs:enumeration value="EDG" />
+      <xs:enumeration value="HFT" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="orderStatus">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="NONE" />
+      <xs:enumeration value="ERROR" />
+      <xs:enumeration value="VERIFIED" />
+      <xs:enumeration value="FILLED" />
+      <xs:enumeration value="CLOSED" />
+      <xs:enumeration value="CANCELLED" />
+      <xs:enumeration value="COMPLETED" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="side">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="B" />
+      <xs:enumeration value="S" />
+      <xs:enumeration value="SS" />
+      <xs:enumeration value="SE" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:complexType name="orderArray" final="#all">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="item" nillable="true" type="tns:order" />
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>

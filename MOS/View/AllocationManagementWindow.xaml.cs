@@ -12,7 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 
-namespace MOS
+namespace MOS.View
 {
     /// <summary>
     /// Interaction logic for AllocationManagementWindow.xaml

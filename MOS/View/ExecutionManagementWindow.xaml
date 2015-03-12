@@ -1,4 +1,4 @@
-﻿<Window x:Class="MOS.ExecutionManagementWindow"
+﻿<Window x:Class="MOS.View.ExecutionManagementWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="Execution Management" Height="277" Width="959">

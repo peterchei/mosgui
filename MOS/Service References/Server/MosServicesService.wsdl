@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definitions xmlns:wsp="http://www.w3.org/ns/ws-policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:tns="http://web.mos.com/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsp1_2="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" name="MosServicesService" targetNamespace="http://web.mos.com/" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <types>
+    <xsd:schema>
+      <xsd:import schemaLocation="http://localhost:9001/mos?xsd=1" namespace="http://web.mos.com/" />
+    </xsd:schema>
+  </types>
+  <message name="getAllocationsByAveragePriceGroupId">
+    <part name="parameters" element="tns:getAllocationsByAveragePriceGroupId" />
+  </message>
+  <message name="getAllocationsByAveragePriceGroupIdResponse">
+    <part name="parameters" element="tns:getAllocationsByAveragePriceGroupIdResponse" />
+  </message>
+  <message name="getOrdersByIds">
+    <part name="parameters" element="tns:getOrdersByIds" />
+  </message>
+  <message name="getOrdersByIdsResponse">
+    <part name="parameters" element="tns:getOrdersByIdsResponse" />
+  </message>
+  <message name="getFillById">
+    <part name="parameters" element="tns:getFillById" />
+  </message>
+  <message name="getFillByIdResponse">
+    <part name="parameters" element="tns:getFillByIdResponse" />
+  </message>
+  <message name="getAllFills">
+    <part name="parameters" element="tns:getAllFills" />
+  </message>
+  <message name="getAllFillsResponse">
+    <part name="parameters" element="tns:getAllFillsResponse" />
+  </message>
+  <message name="getAllocation">
+    <part name="parameters" element="tns:getAllocation" />
+  </message>
+  <message name="getAllocationResponse">
+    <part name="parameters" element="tns:getAllocationResponse" />
+  </message>
+  <message name="getAllOrders">
+    <part name="parameters" element="tns:getAllOrders" />
+  </message>
+  <message name="getAllOrdersResponse">
+    <part name="parameters" element="tns:getAllOrdersResponse" />
+  </message>
+  <message name="getAllAllocations">
+    <part name="parameters" element="tns:getAllAllocations" />
+  </message>
+  <message name="getAllAllocationsResponse">
+    <part name="parameters" element="tns:getAllAllocationsResponse" />
+  </message>
+  <message name="getFillsByOrderId">
+    <part name="parameters" element="tns:getFillsByOrderId" />
+  </message>
+  <message name="getFillsByOrderIdResponse">
+    <part name="parameters" element="tns:getFillsByOrderIdResponse" />
+  </message>
+  <message name="getOrder">
+    <part name="parameters" element="tns:getOrder" />
+  </message>
+  <message name="getOrderResponse">
+    <part name="parameters" element="tns:getOrderResponse" />
+  </message>
+  <portType name="MosServices">
+    <operation name="getAllocationsByAveragePriceGroupId">
+      <input wsam:Action="http://web.mos.com/MosServices/getAllocationsByAveragePriceGroupIdRequest" message="tns:getAllocationsByAveragePriceGroupId" />
+      <output wsam:Action="http://web.mos.com/MosServices/getAllocationsByAveragePriceGroupIdResponse" message="tns:getAllocationsByAveragePriceGroupIdResponse" />
+    </operation>
+    <operation name="getOrdersByIds">
+      <input wsam:Action="http://web.mos.com/MosServices/getOrdersByIdsRequest" message="tns:getOrdersByIds" />
+      <output wsam:Action="http://web.mos.com/MosServices/getOrdersByIdsResponse" message="tns:getOrdersByIdsResponse" />
+    </operation>
+    <operation name="getFillById">
+      <input wsam:Action="http://web.mos.com/MosServices/getFillByIdRequest" message="tns:getFillById" />
+      <output wsam:Action="http://web.mos.com/MosServices/getFillByIdResponse" message="tns:getFillByIdResponse" />
+    </operation>
+    <operation name="getAllFills">
+      <input wsam:Action="http://web.mos.com/MosServices/getAllFillsRequest" message="tns:getAllFills" />
+      <output wsam:Action="http://web.mos.com/MosServices/getAllFillsResponse" message="tns:getAllFillsResponse" />
+    </operation>
+    <operation name="getAllocation">
+      <input wsam:Action="http://web.mos.com/MosServices/getAllocationRequest" message="tns:getAllocation" />
+      <output wsam:Action="http://web.mos.com/MosServices/getAllocationResponse" message="tns:getAllocationResponse" />
+    </operation>
+    <operation name="getAllOrders">
+      <input wsam:Action="http://web.mos.com/MosServices/getAllOrdersRequest" message="tns:getAllOrders" />
+      <output wsam:Action="http://web.mos.com/MosServices/getAllOrdersResponse" message="tns:getAllOrdersResponse" />
+    </operation>
+    <operation name="getAllAllocations">
+      <input wsam:Action="http://web.mos.com/MosServices/getAllAllocationsRequest" message="tns:getAllAllocations" />
+      <output wsam:Action="http://web.mos.com/MosServices/getAllAllocationsResponse" message="tns:getAllAllocationsResponse" />
+    </operation>
+    <operation name="getFillsByOrderId">
+      <input wsam:Action="http://web.mos.com/MosServices/getFillsByOrderIdRequest" message="tns:getFillsByOrderId" />
+      <output wsam:Action="http://web.mos.com/MosServices/getFillsByOrderIdResponse" message="tns:getFillsByOrderIdResponse" />
+    </operation>
+    <operation name="getOrder">
+      <input wsam:Action="http://web.mos.com/MosServices/getOrderRequest" message="tns:getOrder" />
+      <output wsam:Action="http://web.mos.com/MosServices/getOrderResponse" message="tns:getOrderResponse" />
+    </operation>
+  </portType>
+  <binding name="MosServicesPortBinding" type="tns:MosServices">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <operation name="getAllocationsByAveragePriceGroupId">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getOrdersByIds">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getFillById">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getAllFills">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getAllocation">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getAllOrders">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getAllAllocations">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getFillsByOrderId">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getOrder">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+  </binding>
+  <service name="MosServicesService">
+    <port name="MosServicesPort" binding="tns:MosServicesPortBinding">
+      <soap:address location="http://localhost:9001/mos" />
+    </port>
+  </service>
+</definitions>

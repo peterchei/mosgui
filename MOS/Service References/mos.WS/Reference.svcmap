@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="e8124503-d341-47b7-a5c7-1dab2d47d7e4" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="8bc59c27-1a2a-434f-8a47-34ae9cf163af" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
   <ClientOptions>
     <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
     <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
@@ -19,11 +19,11 @@
     <ServiceContractMappings />
   </ClientOptions>
   <MetadataSources>
-    <MetadataSource Address="http://localhost:9001/myService?WSDL" Protocol="http" SourceId="1" />
+    <MetadataSource Address="http://localhost:9001/mos/OrderWS?WSDL" Protocol="http" SourceId="1" />
   </MetadataSources>
   <Metadata>
-    <MetadataFile FileName="MyServiceImplService.wsdl" MetadataType="Wsdl" ID="3c9996db-e11a-43fb-ae99-c8af833271b6" SourceId="1" SourceUrl="http://localhost:9001/myService?WSDL" />
-    <MetadataFile FileName="myService.xsd" MetadataType="Schema" ID="c4e6d982-cf84-454b-8c8c-b8e2fc7986f6" SourceId="1" SourceUrl="http://localhost:9001/myService?xsd=1" />
+    <MetadataFile FileName="OrderWS.xsd" MetadataType="Schema" ID="13f54bef-49b0-45fc-b53e-783a8763e4e5" SourceId="1" SourceUrl="http://localhost:9001/mos/OrderWS?xsd=1" />
+    <MetadataFile FileName="OrderWSEntryPointService.wsdl" MetadataType="Wsdl" ID="faeef12e-767d-406f-88c7-b4fc146bc2e1" SourceId="1" SourceUrl="http://localhost:9001/mos/OrderWS?WSDL" />
   </Metadata>
   <Extensions>
     <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />

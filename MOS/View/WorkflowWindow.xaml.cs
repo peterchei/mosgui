@@ -12,7 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 
-namespace MOS
+namespace MOS.View
 {
     /// <summary>
     /// Interaction logic for Window1.xaml
@@ -22,6 +22,13 @@ namespace MOS
         public WorkflowWindow()
         {
             InitializeComponent();
+            DataContext = new MOS.Model.WorkflowGridModel();
+        }
+
+
+        private void Window_Activated(object sender, EventArgs e)
+        {
+
         }
     }
 }

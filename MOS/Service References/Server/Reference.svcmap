@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="0d0c8cc5-de5f-46e8-bae9-60702a671c16" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="880ecb36-e86e-4212-ab9d-8516f59f7d30" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
   <ClientOptions>
     <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
     <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
     <EnableDataBinding>true</EnableDataBinding>
     <ExcludedTypes />
     <ImportXmlTypes>false</ImportXmlTypes>
-    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateInternalTypes>true</GenerateInternalTypes>
     <GenerateMessageContracts>false</GenerateMessageContracts>
     <NamespaceMappings />
     <CollectionMappings />
@@ -19,11 +19,11 @@
     <ServiceContractMappings />
   </ClientOptions>
   <MetadataSources>
-    <MetadataSource Address="http://localhost:9001/myService?WSDL" Protocol="http" SourceId="1" />
+    <MetadataSource Address="http://localhost:9001/mos?WSDL" Protocol="http" SourceId="1" />
   </MetadataSources>
   <Metadata>
-    <MetadataFile FileName="MyServiceImplService.wsdl" MetadataType="Wsdl" ID="2f26b663-6133-4b8e-b063-f656ce132650" SourceId="1" SourceUrl="http://localhost:9001/myService?WSDL" />
-    <MetadataFile FileName="myService.xsd" MetadataType="Schema" ID="11e4cf8d-90f3-48e0-aef3-4e53565bcc7c" SourceId="1" SourceUrl="http://localhost:9001/myService?xsd=1" />
+    <MetadataFile FileName="mos.xsd" MetadataType="Schema" ID="f0dc4412-aff6-4973-9970-892b73bf52d3" SourceId="1" SourceUrl="http://localhost:9001/mos?xsd=1" />
+    <MetadataFile FileName="MosServicesService.wsdl" MetadataType="Wsdl" ID="206d517a-d9c4-4fcb-b091-d668a853c25c" SourceId="1" SourceUrl="http://localhost:9001/mos?WSDL" />
   </Metadata>
   <Extensions>
     <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />

@@ -27,27 +27,27 @@ namespace MOS
 
         private void WorkFlowButton_Click(object sender, RoutedEventArgs e)
         {
-            new WorkflowWindow().Show();
+            new MOS.View.WorkflowWindow().Show();
         }
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {
-            new AllocationManagementWindow().Show();
+            new MOS.View.AllocationManagementWindow().Show();
         }
 
         private void Button_Click_1(object sender, RoutedEventArgs e)
         {
-            new TaskStationWindow().Show();
+            new MOS.View.TaskStationWindow().Show();
         }
 
         private void Button_Click_2(object sender, RoutedEventArgs e)
         {
-            new TradeEnquiryWindow().Show();
+            new MOS.View.TradeEnquiryWindow().Show();
         }
 
         private void Button_Click_3(object sender, RoutedEventArgs e)
         {
-            new ExecutionManagementWindow().Show();
+            new MOS.View.ExecutionManagementWindow().Show();
         }
 
         private void Button_Click_4(object sender, RoutedEventArgs e)

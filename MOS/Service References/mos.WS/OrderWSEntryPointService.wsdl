@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definitions xmlns:wsp="http://www.w3.org/ns/ws-policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:tns="http://web.mos.com/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsp1_2="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" name="OrderWSEntryPointService" targetNamespace="http://web.mos.com/" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <types>
+    <xsd:schema>
+      <xsd:import schemaLocation="http://localhost:9001/mos/OrderWS?xsd=1" namespace="http://web.mos.com/" />
+    </xsd:schema>
+  </types>
+  <message name="getAllOrders">
+    <part name="arg0" type="tns:serviceRequest" />
+  </message>
+  <message name="getAllOrdersResponse">
+    <part name="return" type="tns:orderArray" />
+  </message>
+  <message name="getOrdersByIds">
+    <part name="arg0" type="tns:serviceRequest" />
+  </message>
+  <message name="getOrdersByIdsResponse">
+    <part name="return" type="tns:orderArray" />
+  </message>
+  <message name="getOrder">
+    <part name="arg0" type="tns:serviceRequest" />
+  </message>
+  <message name="getOrderResponse">
+    <part name="return" type="tns:order" />
+  </message>
+  <portType name="OrderWS">
+    <operation name="getAllOrders">
+      <input wsam:Action="http://web.mos.com/OrderWS/getAllOrdersRequest" message="tns:getAllOrders" />
+      <output wsam:Action="http://web.mos.com/OrderWS/getAllOrdersResponse" message="tns:getAllOrdersResponse" />
+    </operation>
+    <operation name="getOrdersByIds">
+      <input wsam:Action="http://web.mos.com/OrderWS/getOrdersByIdsRequest" message="tns:getOrdersByIds" />
+      <output wsam:Action="http://web.mos.com/OrderWS/getOrdersByIdsResponse" message="tns:getOrdersByIdsResponse" />
+    </operation>
+    <operation name="getOrder">
+      <input wsam:Action="http://web.mos.com/OrderWS/getOrderRequest" message="tns:getOrder" />
+      <output wsam:Action="http://web.mos.com/OrderWS/getOrderResponse" message="tns:getOrderResponse" />
+    </operation>
+  </portType>
+  <binding name="OrderWSEntryPointPortBinding" type="tns:OrderWS">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" style="rpc" />
+    <operation name="getAllOrders">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" namespace="http://web.mos.com/" />
+      </input>
+      <output>
+        <soap:body use="literal" namespace="http://web.mos.com/" />
+      </output>
+    </operation>
+    <operation name="getOrdersByIds">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" namespace="http://web.mos.com/" />
+      </input>
+      <output>
+        <soap:body use="literal" namespace="http://web.mos.com/" />
+      </output>
+    </operation>
+    <operation name="getOrder">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" namespace="http://web.mos.com/" />
+      </input>
+      <output>
+        <soap:body use="literal" namespace="http://web.mos.com/" />
+      </output>
+    </operation>
+  </binding>
+  <service name="OrderWSEntryPointService">
+    <port name="OrderWSEntryPointPort" binding="tns:OrderWSEntryPointPortBinding">
+      <soap:address location="http://localhost:9001/mos/OrderWS" />
+    </port>
+  </service>
+</definitions>

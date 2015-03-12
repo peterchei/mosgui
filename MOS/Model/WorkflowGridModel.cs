@@ -9,32 +9,33 @@ using System.Windows.Data;
 using System.Threading;
 
 
-namespace MOS
+namespace MOS.Model
 {
 
     public class WorkflowGridModel
     {
         public ICollectionView Orders { get; private set; }
-        public ICollectionView GroupedOrders { get; private set; }
+        public ICollectionView Countries { get; private set; }
 
+        protected List<string> exchange = new List<string>();
+        protected List<string> Book = new List<string>();
+        
 
         public WorkflowGridModel()
         {
-        
-            List<Order> orders = new List<Order>
-                                 {
-                                     new Order(),
-                                     new Order(),
-                                     new Order(),
-                                     new Order()
-                                 };
+             List<Server.order> orderList = new List<Server.order>();
+             MOS.Server.MosServicesClient client = new MOS.Server.MosServicesClient();      
 
-            Orders = CollectionViewSource.GetDefaultView(orders);
+            Server.order[] od = client.getAllOrders(10);
+            for (int i = 0; i < od.Length; i++)
+            {
+                orderList.Add(od[i]);
+            }
 
-            GroupedOrders = new ListCollectionView(orders);
-            GroupedOrders.GroupDescriptions.Add(new PropertyGroupDescription("Account"));
+            Console.WriteLine("Orders count" + od.Length);
+            Orders = CollectionViewSource.GetDefaultView(orderList);
 
-
+            
         }
     }
 }
