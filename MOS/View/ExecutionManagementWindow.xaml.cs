@@ -22,6 +22,7 @@ namespace MOS.View
         public ExecutionManagementWindow()
         {
             InitializeComponent();
+            DataContext = new MOS.Model.ExecutionGridModel();
         }
     }
 }

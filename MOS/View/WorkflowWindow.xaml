@@ -1,7 +1,7 @@
 ﻿<Window x:Class="MOS.View.WorkflowWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Workflow" Height="567" Width="994" Activated="Window_Activated">
+        Title="Workflow" Height="747.597" Width="1253.701" Activated="Window_Activated">
 
 
 
@@ -56,7 +56,9 @@
         <Label Content="Region" Grid.Column="1" HorizontalAlignment="Left" Margin="20,130,0,0" Grid.Row="1" VerticalAlignment="Top" RenderTransformOrigin="0.625,3.4" Height="25" Width="55"/>
         <Label Content="ISIN" HorizontalAlignment="Left" Margin="10,160,0,0" VerticalAlignment="Top" RenderTransformOrigin="0,2.2" Height="25" Width="40" Grid.Row="1"/>
         <Label Content="Exchange" HorizontalAlignment="Left" Margin="10,40,0,0" VerticalAlignment="Top" RenderTransformOrigin="0,2.2" Height="25" Width="85" Grid.Row="1"/>
-        <DataGrid Grid.Row="3" Grid.ColumnSpan="3" ItemsSource="{Binding Orders}" AutoGenerateColumns="True" />
+        <DataGrid Grid.Row="3" Grid.ColumnSpan="3" ItemsSource="{Binding GroupedOrders}" AutoGenerateColumns="True" >
+
+        </DataGrid>
 
     </Grid>
 

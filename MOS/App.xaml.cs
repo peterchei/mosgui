@@ -5,6 +5,7 @@ using System.Data;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
+using MOS.Event;
 
 namespace MOS
 {
@@ -13,5 +14,13 @@ namespace MOS
     /// </summary>
     public partial class App : Application
     {
+
+
+        private void Application_Startup(object sender, StartupEventArgs e)
+        {
+
+            new EventListener( "topic://MOS.HEARTBEAT_OUT", "activemq:tcp://localhost:8081").Start();
+
+        }
     }
 }

@@ -24,7 +24,7 @@
             <MenuItem Header="_Window" />
             <MenuItem Header="_Help" />
         </Menu>
-        <DataGrid Grid.Row="2" Grid.ColumnSpan="3"/>
+        <DataGrid Grid.Row="2" Grid.ColumnSpan="3" ItemsSource="{Binding Fills}" AutoGenerateColumns="True" />
         <GroupBox Header="Summary" Margin="15,0,16,0" VerticalAlignment="Top" Height="55" Grid.Column="2" Grid.Row="1">
             <WrapPanel>
                 <Label Content="No. of Fills" HorizontalAlignment="Left" VerticalAlignment="Top" />

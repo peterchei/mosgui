@@ -15,6 +15,7 @@ namespace MOS.Model
     public class WorkflowGridModel
     {
         public ICollectionView Orders { get; private set; }
+        public ICollectionView GroupedOrders { get; private set; }
         public ICollectionView Countries { get; private set; }
 
         protected List<string> exchange = new List<string>();
@@ -34,6 +35,9 @@ namespace MOS.Model
 
             Console.WriteLine("Orders count" + od.Length);
             Orders = CollectionViewSource.GetDefaultView(orderList);
+
+            GroupedOrders = new ListCollectionView(orderList);
+            GroupedOrders.GroupDescriptions.Add(new PropertyGroupDescription("orderId"));
 
             
         }

@@ -6,6 +6,8 @@
   <xs:element name="getAllFillsResponse" type="tns:getAllFillsResponse" />
   <xs:element name="getAllOrders" type="tns:getAllOrders" />
   <xs:element name="getAllOrdersResponse" type="tns:getAllOrdersResponse" />
+  <xs:element name="getAllPendingTasks" type="tns:getAllPendingTasks" />
+  <xs:element name="getAllPendingTasksResponse" type="tns:getAllPendingTasksResponse" />
   <xs:element name="getAllocation" type="tns:getAllocation" />
   <xs:element name="getAllocationResponse" type="tns:getAllocationResponse" />
   <xs:element name="getAllocationsByAveragePriceGroupId" type="tns:getAllocationsByAveragePriceGroupId" />
@@ -18,6 +20,47 @@
   <xs:element name="getOrderResponse" type="tns:getOrderResponse" />
   <xs:element name="getOrdersByIds" type="tns:getOrdersByIds" />
   <xs:element name="getOrdersByIdsResponse" type="tns:getOrdersByIdsResponse" />
+  <xs:element name="getTask" type="tns:getTask" />
+  <xs:element name="getTaskResponse" type="tns:getTaskResponse" />
+  <xs:element name="getTasksByEntityId" type="tns:getTasksByEntityId" />
+  <xs:element name="getTasksByEntityIdResponse" type="tns:getTasksByEntityIdResponse" />
+  <xs:complexType name="getTasksByEntityId">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="arg0" type="tns:entityType" />
+      <xs:element name="arg1" type="xs:long" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getTasksByEntityIdResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:task" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="task">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="assignedGroup" type="xs:string" />
+      <xs:element minOccurs="0" name="assignedUser" type="xs:string" />
+      <xs:element minOccurs="0" name="comments" type="xs:string" />
+      <xs:element minOccurs="0" name="creationTime" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="description" type="xs:string" />
+      <xs:element minOccurs="0" name="modifiedTime" type="xs:dateTime" />
+      <xs:element name="objectId" type="xs:long" />
+      <xs:element minOccurs="0" name="objectType" type="tns:entityType" />
+      <xs:element minOccurs="0" name="priority" type="tns:priority" />
+      <xs:element name="taskId" type="xs:long" />
+      <xs:element minOccurs="0" name="taskStatus" type="tns:taskStatus" />
+      <xs:element minOccurs="0" name="taskType" type="tns:taskType" />
+      <xs:element name="tradeDate" type="xs:int" />
+      <xs:element name="version" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getAllPendingTasks">
+    <xs:sequence />
+  </xs:complexType>
+  <xs:complexType name="getAllPendingTasksResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:task" />
+    </xs:sequence>
+  </xs:complexType>
   <xs:complexType name="getAllOrders">
     <xs:sequence>
       <xs:element name="arg0" type="xs:int" />
@@ -76,7 +119,7 @@
       <xs:element minOccurs="0" name="capacity" type="tns:capacity" />
       <xs:element name="exchangeId" type="xs:long" />
       <xs:element minOccurs="0" name="executedShares" type="xs:decimal" />
-      <xs:element minOccurs="0" name="executionTime" type="tns:timestamp" />
+      <xs:element minOccurs="0" name="executionTime" type="xs:dateTime" />
       <xs:element minOccurs="0" name="externalRef" type="xs:string" />
       <xs:element name="fillId" type="xs:long" />
       <xs:element name="instrumentId" type="xs:long" />
@@ -88,9 +131,14 @@
       <xs:element name="version" type="xs:int" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="timestamp">
+  <xs:complexType name="getTask">
     <xs:sequence>
-      <xs:element name="nanos" type="xs:int" />
+      <xs:element name="arg0" type="xs:long" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getTaskResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="return" type="tns:task" />
     </xs:sequence>
   </xs:complexType>
   <xs:complexType name="getAllFills">
@@ -158,16 +206,6 @@
       <xs:element minOccurs="0" name="return" type="tns:allocation" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="getAllocationsByAveragePriceGroupId">
-    <xs:sequence>
-      <xs:element name="arg0" type="xs:long" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getAllocationsByAveragePriceGroupIdResponse">
-    <xs:sequence>
-      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:allocation" />
-    </xs:sequence>
-  </xs:complexType>
   <xs:complexType name="getOrder">
     <xs:sequence>
       <xs:element name="arg0" type="xs:long" />
@@ -176,6 +214,16 @@
   <xs:complexType name="getOrderResponse">
     <xs:sequence>
       <xs:element minOccurs="0" name="return" type="tns:order" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getAllocationsByAveragePriceGroupId">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:long" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getAllocationsByAveragePriceGroupIdResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:allocation" />
     </xs:sequence>
   </xs:complexType>
   <xs:complexType name="getFillById">
@@ -188,6 +236,43 @@
       <xs:element minOccurs="0" name="return" type="tns:fill" />
     </xs:sequence>
   </xs:complexType>
+  <xs:simpleType name="entityType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="ORDER" />
+      <xs:enumeration value="FILL" />
+      <xs:enumeration value="ALLOC" />
+      <xs:enumeration value="APG" />
+      <xs:enumeration value="TRADE" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="priority">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="LOW" />
+      <xs:enumeration value="NORMAL" />
+      <xs:enumeration value="HIGH" />
+      <xs:enumeration value="URGENT" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="taskStatus">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="NONE" />
+      <xs:enumeration value="NEW" />
+      <xs:enumeration value="IN_PROGRESS" />
+      <xs:enumeration value="CLOSED" />
+      <xs:enumeration value="CANCELLED" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="taskType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="FIGURATION" />
+      <xs:enumeration value="CLIENTSERVICING" />
+      <xs:enumeration value="BOOKING" />
+      <xs:enumeration value="TRADEMANAGEMENT" />
+      <xs:enumeration value="CONFIRMATION" />
+      <xs:enumeration value="SETTLEMENT" />
+      <xs:enumeration value="REFDATA" />
+    </xs:restriction>
+  </xs:simpleType>
   <xs:simpleType name="capacity">
     <xs:restriction base="xs:string">
       <xs:enumeration value="Agency" />
