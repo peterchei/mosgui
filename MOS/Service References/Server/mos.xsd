@@ -24,13 +24,12 @@
   <xs:element name="getTaskResponse" type="tns:getTaskResponse" />
   <xs:element name="getTasksByEntityId" type="tns:getTasksByEntityId" />
   <xs:element name="getTasksByEntityIdResponse" type="tns:getTasksByEntityIdResponse" />
-  <xs:complexType name="getTasksByEntityId">
-    <xs:sequence>
-      <xs:element minOccurs="0" name="arg0" type="tns:entityType" />
-      <xs:element name="arg1" type="xs:long" />
-    </xs:sequence>
+  <xs:element name="showWorkflowRequest" type="tns:showWorkflowRequest" />
+  <xs:element name="showWorkflowRequestResponse" type="tns:showWorkflowRequestResponse" />
+  <xs:complexType name="getAllPendingTasks">
+    <xs:sequence />
   </xs:complexType>
-  <xs:complexType name="getTasksByEntityIdResponse">
+  <xs:complexType name="getAllPendingTasksResponse">
     <xs:sequence>
       <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:task" />
     </xs:sequence>
@@ -53,22 +52,59 @@
       <xs:element name="version" type="xs:int" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="getAllPendingTasks">
-    <xs:sequence />
-  </xs:complexType>
-  <xs:complexType name="getAllPendingTasksResponse">
+  <xs:complexType name="getTask">
     <xs:sequence>
-      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:task" />
+      <xs:element name="arg0" type="xs:long" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="getAllOrders">
+  <xs:complexType name="getTaskResponse">
     <xs:sequence>
-      <xs:element name="arg0" type="xs:int" />
+      <xs:element minOccurs="0" name="return" type="tns:task" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="getAllOrdersResponse">
+  <xs:complexType name="getAllocation">
     <xs:sequence>
-      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:order" />
+      <xs:element name="arg0" type="xs:long" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getAllocationResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="return" type="tns:allocation" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="allocation">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="allocStatus" type="tns:allocStatus" />
+      <xs:element minOccurs="0" name="allocType" type="tns:allocType" />
+      <xs:element name="allocationId" type="xs:long" />
+      <xs:element minOccurs="0" name="allocationPrice" type="xs:decimal" />
+      <xs:element name="averagePrcGrpId" type="xs:long" />
+      <xs:element minOccurs="0" name="averagePrice" type="xs:decimal" />
+      <xs:element minOccurs="0" name="clearingMechanism" type="xs:string" />
+      <xs:element name="clientSSI" type="xs:long" />
+      <xs:element minOccurs="0" name="commission" type="xs:decimal" />
+      <xs:element minOccurs="0" name="commissionAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="commissionType" type="tns:commissionType" />
+      <xs:element name="exchangeId" type="xs:long" />
+      <xs:element name="firmDepo" type="xs:long" />
+      <xs:element name="instrumentId" type="xs:long" />
+      <xs:element minOccurs="0" name="paymentMethod" type="tns:paymentMethod" />
+      <xs:element minOccurs="0" name="quantity" type="xs:decimal" />
+      <xs:element name="settleDate" type="xs:int" />
+      <xs:element name="subAccountId" type="xs:long" />
+      <xs:element name="topAccountId" type="xs:long" />
+      <xs:element name="tradeDate" type="xs:int" />
+      <xs:element name="version" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getOrder">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:long" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getOrderResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="return" type="tns:order" />
     </xs:sequence>
   </xs:complexType>
   <xs:complexType name="order">
@@ -104,14 +140,24 @@
       <xs:element name="version" type="xs:int" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="getFillsByOrderId">
+  <xs:complexType name="getAllocationsByAveragePriceGroupId">
     <xs:sequence>
       <xs:element name="arg0" type="xs:long" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="getFillsByOrderIdResponse">
+  <xs:complexType name="getAllocationsByAveragePriceGroupIdResponse">
     <xs:sequence>
-      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:fill" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:allocation" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getFillById">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:long" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getFillByIdResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="return" type="tns:fill" />
     </xs:sequence>
   </xs:complexType>
   <xs:complexType name="fill">
@@ -131,14 +177,35 @@
       <xs:element name="version" type="xs:int" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="getTask">
+  <xs:complexType name="getTasksByEntityId">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="arg0" type="tns:entityType" />
+      <xs:element name="arg1" type="xs:long" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getTasksByEntityIdResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:task" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getAllOrders">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getAllOrdersResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:order" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getFillsByOrderId">
     <xs:sequence>
       <xs:element name="arg0" type="xs:long" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="getTaskResponse">
+  <xs:complexType name="getFillsByOrderIdResponse">
     <xs:sequence>
-      <xs:element minOccurs="0" name="return" type="tns:task" />
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:fill" />
     </xs:sequence>
   </xs:complexType>
   <xs:complexType name="getAllFills">
@@ -151,6 +218,40 @@
       <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:fill" />
     </xs:sequence>
   </xs:complexType>
+  <xs:complexType name="showWorkflowRequest">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="arg0" type="tns:newOrderRequest" />
+      <xs:element minOccurs="0" name="arg1" type="tns:cancelOrderRequest" />
+      <xs:element minOccurs="0" name="arg2" type="tns:cancelReplaceOrderRequest" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="newOrderRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:request">
+        <xs:sequence />
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="request" abstract="true">
+    <xs:sequence />
+  </xs:complexType>
+  <xs:complexType name="cancelOrderRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:request">
+        <xs:sequence />
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="cancelReplaceOrderRequest">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:request">
+        <xs:sequence />
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:complexType name="showWorkflowRequestResponse">
+    <xs:sequence />
+  </xs:complexType>
   <xs:complexType name="getAllAllocations">
     <xs:sequence>
       <xs:element name="arg0" type="xs:long" />
@@ -161,31 +262,6 @@
       <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:allocation" />
     </xs:sequence>
   </xs:complexType>
-  <xs:complexType name="allocation">
-    <xs:sequence>
-      <xs:element minOccurs="0" name="allocStatus" type="tns:allocStatus" />
-      <xs:element minOccurs="0" name="allocType" type="tns:allocType" />
-      <xs:element name="allocationId" type="xs:long" />
-      <xs:element minOccurs="0" name="allocationPrice" type="xs:decimal" />
-      <xs:element name="averagePrcGrpId" type="xs:long" />
-      <xs:element minOccurs="0" name="averagePrice" type="xs:decimal" />
-      <xs:element minOccurs="0" name="clearingMechanism" type="xs:string" />
-      <xs:element name="clientSSI" type="xs:long" />
-      <xs:element minOccurs="0" name="commission" type="xs:decimal" />
-      <xs:element minOccurs="0" name="commissionAmount" type="xs:decimal" />
-      <xs:element minOccurs="0" name="commissionType" type="tns:commissionType" />
-      <xs:element name="exchangeId" type="xs:long" />
-      <xs:element name="firmDepo" type="xs:long" />
-      <xs:element name="instrumentId" type="xs:long" />
-      <xs:element minOccurs="0" name="paymentMethod" type="tns:paymentMethod" />
-      <xs:element minOccurs="0" name="quantity" type="xs:decimal" />
-      <xs:element name="settleDate" type="xs:int" />
-      <xs:element name="subAccountId" type="xs:long" />
-      <xs:element name="topAccountId" type="xs:long" />
-      <xs:element name="tradeDate" type="xs:int" />
-      <xs:element name="version" type="xs:int" />
-    </xs:sequence>
-  </xs:complexType>
   <xs:complexType name="getOrdersByIds">
     <xs:sequence>
       <xs:element minOccurs="0" maxOccurs="unbounded" name="arg0" nillable="true" type="xs:long" />
@@ -194,46 +270,6 @@
   <xs:complexType name="getOrdersByIdsResponse">
     <xs:sequence>
       <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:order" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getAllocation">
-    <xs:sequence>
-      <xs:element name="arg0" type="xs:long" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getAllocationResponse">
-    <xs:sequence>
-      <xs:element minOccurs="0" name="return" type="tns:allocation" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getOrder">
-    <xs:sequence>
-      <xs:element name="arg0" type="xs:long" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getOrderResponse">
-    <xs:sequence>
-      <xs:element minOccurs="0" name="return" type="tns:order" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getAllocationsByAveragePriceGroupId">
-    <xs:sequence>
-      <xs:element name="arg0" type="xs:long" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getAllocationsByAveragePriceGroupIdResponse">
-    <xs:sequence>
-      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:allocation" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getFillById">
-    <xs:sequence>
-      <xs:element name="arg0" type="xs:long" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getFillByIdResponse">
-    <xs:sequence>
-      <xs:element minOccurs="0" name="return" type="tns:fill" />
     </xs:sequence>
   </xs:complexType>
   <xs:simpleType name="entityType">
@@ -273,11 +309,19 @@
       <xs:enumeration value="REFDATA" />
     </xs:restriction>
   </xs:simpleType>
-  <xs:simpleType name="capacity">
+  <xs:simpleType name="allocStatus">
     <xs:restriction base="xs:string">
-      <xs:enumeration value="Agency" />
-      <xs:enumeration value="Principal" />
-      <xs:enumeration value="Mixed" />
+      <xs:enumeration value="NEW" />
+      <xs:enumeration value="ERROR" />
+      <xs:enumeration value="AMEND" />
+      <xs:enumeration value="CANCELLED" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="allocType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="BLOCK" />
+      <xs:enumeration value="TRADE" />
+      <xs:enumeration value="EOD" />
     </xs:restriction>
   </xs:simpleType>
   <xs:simpleType name="commissionType">
@@ -286,6 +330,20 @@
       <xs:enumeration value="CPS" />
       <xs:enumeration value="FLAT" />
       <xs:enumeration value="PERCENT" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="paymentMethod">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="DVP" />
+      <xs:enumeration value="FOP" />
+      <xs:enumeration value="TBA" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="capacity">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Agency" />
+      <xs:enumeration value="Principal" />
+      <xs:enumeration value="Mixed" />
     </xs:restriction>
   </xs:simpleType>
   <xs:simpleType name="flowType">
@@ -317,28 +375,6 @@
       <xs:enumeration value="S" />
       <xs:enumeration value="SS" />
       <xs:enumeration value="SE" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="allocStatus">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="NEW" />
-      <xs:enumeration value="ERROR" />
-      <xs:enumeration value="AMEND" />
-      <xs:enumeration value="CANCELLED" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="allocType">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="BLOCK" />
-      <xs:enumeration value="TRADE" />
-      <xs:enumeration value="EOD" />
-    </xs:restriction>
-  </xs:simpleType>
-  <xs:simpleType name="paymentMethod">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="DVP" />
-      <xs:enumeration value="FOP" />
-      <xs:enumeration value="TBA" />
     </xs:restriction>
   </xs:simpleType>
 </xs:schema>

@@ -17,19 +17,19 @@
                 <RowDefinition Height="456*"/>
             </Grid.RowDefinitions>
             <GridSplitter HorizontalAlignment="Stretch" Grid.ColumnSpan="4"  Grid.Row="2"/>
-            <DataGrid Margin="5,30,5,8" Grid.Row="1" Grid.Column="1"/>
-            <DataGrid Margin="0,30,5,8" Grid.Column="3" Grid.Row="1"/>
+            <DataGrid Margin="5,30,5,8" Grid.Row="1" Grid.Column="1" ItemsSource="{Binding Orders}" AutoGenerateColumns="True"/>
+            <DataGrid Margin="0,30,5,8" Grid.Column="3" Grid.Row="1" ItemsSource="{Binding Allocations}" AutoGenerateColumns="True" />
             <TabControl Grid.Row="3" Grid.ColumnSpan="4">
 
                 <TabItem Header="Blocks">
                     <Grid Background="#FFE5E5E5">
-                        <DataGrid/>
+                        <DataGrid ItemsSource="{Binding Allocations}" AutoGenerateColumns="True"/>
                     </Grid>
                 </TabItem>
 
                 <TabItem Header="Allocations">
                     <Grid Background="#FFE5E5E5">
-                        <DataGrid/>
+                        <DataGrid ItemsSource="{Binding Allocations}" AutoGenerateColumns="True"/>
                     </Grid>
                 </TabItem>
 
@@ -37,7 +37,7 @@
 
                 <TabItem Header="Tasks">
                     <Grid Background="#FFE5E5E5">
-                        <DataGrid/>
+                        <DataGrid ItemsSource="{Binding Tasks}" AutoGenerateColumns="True"/>
                     </Grid>
                 </TabItem>
             </TabControl>

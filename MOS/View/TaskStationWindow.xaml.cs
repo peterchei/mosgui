@@ -22,6 +22,7 @@ namespace MOS.View
         public TaskStationWindow()
         {
             InitializeComponent();
+            DataContext = new MOS.Model.TestModel();
         }
     }
 }

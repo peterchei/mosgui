@@ -22,6 +22,7 @@ namespace MOS.View
         public AllocationManagementWindow()
         {
             InitializeComponent();
+            DataContext = new MOS.Model.TestModel();
         }
 
         private void Label_MouseDoubleClick(object sender, MouseButtonEventArgs e)

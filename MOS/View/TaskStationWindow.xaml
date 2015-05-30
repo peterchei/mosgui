@@ -12,7 +12,7 @@
             <RowDefinition Height="65"/>
             <RowDefinition/>
         </Grid.RowDefinitions>
-        <DataGrid Grid.ColumnSpan="3" Grid.Row="1"/>
+        <DataGrid Grid.ColumnSpan="3" Grid.Row="1"  ItemsSource="{Binding Tasks}" AutoGenerateColumns="True"/>
         <Label Content="From" HorizontalAlignment="Left" Margin="5,4,0,0" VerticalAlignment="Top" Height="25" Width="39"/>
         <DatePicker HorizontalAlignment="Left" Margin="60,4,0,0" VerticalAlignment="Top" Height="24" Width="106"/>
         <Label Content="To" HorizontalAlignment="Left" Margin="5,34,0,0" VerticalAlignment="Top" Height="25" Width="24"/>

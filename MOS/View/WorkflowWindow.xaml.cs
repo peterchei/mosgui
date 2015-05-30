@@ -22,7 +22,7 @@ namespace MOS.View
         public WorkflowWindow()
         {
             InitializeComponent();
-            DataContext = new MOS.Model.WorkflowGridModel();
+            DataContext = new MOS.Model.TestModel();
         }
 
 

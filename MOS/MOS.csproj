@@ -82,6 +82,7 @@
     <Compile Include="Domain\DomainObject.cs" />
     <Compile Include="Event\EventListener.cs" />
     <Compile Include="Model\ExecutionGridModel.cs" />
+    <Compile Include="Model\TestModel.cs" />
     <Compile Include="Service References\Server\Reference.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
@@ -223,6 +224,9 @@
       <DependentUpon>Reference.svcmap</DependentUpon>
     </None>
     <None Include="Service References\Server\MOS.Server.order.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\Server\MOS.Server.showWorkflowRequestResponse.datasource">
       <DependentUpon>Reference.svcmap</DependentUpon>
     </None>
     <None Include="Service References\Server\MOS.Server.task.datasource">

@@ -18,6 +18,7 @@ namespace MOS.Server {
         // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
         [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getTaskRequest", ReplyAction="http://web.mos.com/MosServices/getTaskResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
         [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
         MOS.Server.getTaskResponse getTask(MOS.Server.getTaskRequest request);
         
@@ -27,6 +28,7 @@ namespace MOS.Server {
         // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
         [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getOrderRequest", ReplyAction="http://web.mos.com/MosServices/getOrderResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
         [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
         MOS.Server.getOrderResponse getOrder(MOS.Server.getOrderRequest request);
         
@@ -34,17 +36,19 @@ namespace MOS.Server {
         System.Threading.Tasks.Task<MOS.Server.getOrderResponse> getOrderAsync(MOS.Server.getOrderRequest request);
         
         // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
-        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllFillsRequest", ReplyAction="http://web.mos.com/MosServices/getAllFillsResponse")]
+        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getOrdersByIdsRequest", ReplyAction="http://web.mos.com/MosServices/getOrdersByIdsResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
         [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
-        MOS.Server.getAllFillsResponse getAllFills(MOS.Server.getAllFillsRequest request);
+        MOS.Server.getOrdersByIdsResponse getOrdersByIds(MOS.Server.getOrdersByIdsRequest request);
         
-        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllFillsRequest", ReplyAction="http://web.mos.com/MosServices/getAllFillsResponse")]
-        System.Threading.Tasks.Task<MOS.Server.getAllFillsResponse> getAllFillsAsync(MOS.Server.getAllFillsRequest request);
+        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getOrdersByIdsRequest", ReplyAction="http://web.mos.com/MosServices/getOrdersByIdsResponse")]
+        System.Threading.Tasks.Task<MOS.Server.getOrdersByIdsResponse> getOrdersByIdsAsync(MOS.Server.getOrdersByIdsRequest request);
         
         // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
         [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllocationRequest", ReplyAction="http://web.mos.com/MosServices/getAllocationResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
         [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
         MOS.Server.getAllocationResponse getAllocation(MOS.Server.getAllocationRequest request);
         
@@ -54,6 +58,7 @@ namespace MOS.Server {
         // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
         [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllOrdersRequest", ReplyAction="http://web.mos.com/MosServices/getAllOrdersResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
         [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
         MOS.Server.getAllOrdersResponse getAllOrders(MOS.Server.getAllOrdersRequest request);
         
@@ -61,17 +66,9 @@ namespace MOS.Server {
         System.Threading.Tasks.Task<MOS.Server.getAllOrdersResponse> getAllOrdersAsync(MOS.Server.getAllOrdersRequest request);
         
         // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
-        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getOrdersByIdsRequest", ReplyAction="http://web.mos.com/MosServices/getOrdersByIdsResponse")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
-        MOS.Server.getOrdersByIdsResponse getOrdersByIds(MOS.Server.getOrdersByIdsRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getOrdersByIdsRequest", ReplyAction="http://web.mos.com/MosServices/getOrdersByIdsResponse")]
-        System.Threading.Tasks.Task<MOS.Server.getOrdersByIdsResponse> getOrdersByIdsAsync(MOS.Server.getOrdersByIdsRequest request);
-        
-        // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
         [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getFillByIdRequest", ReplyAction="http://web.mos.com/MosServices/getFillByIdResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
         [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
         MOS.Server.getFillByIdResponse getFillById(MOS.Server.getFillByIdRequest request);
         
@@ -79,8 +76,19 @@ namespace MOS.Server {
         System.Threading.Tasks.Task<MOS.Server.getFillByIdResponse> getFillByIdAsync(MOS.Server.getFillByIdRequest request);
         
         // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
+        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllFillsRequest", ReplyAction="http://web.mos.com/MosServices/getAllFillsResponse")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
+        [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
+        MOS.Server.getAllFillsResponse getAllFills(MOS.Server.getAllFillsRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllFillsRequest", ReplyAction="http://web.mos.com/MosServices/getAllFillsResponse")]
+        System.Threading.Tasks.Task<MOS.Server.getAllFillsResponse> getAllFillsAsync(MOS.Server.getAllFillsRequest request);
+        
+        // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
         [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getFillsByOrderIdRequest", ReplyAction="http://web.mos.com/MosServices/getFillsByOrderIdResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
         [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
         MOS.Server.getFillsByOrderIdResponse getFillsByOrderId(MOS.Server.getFillsByOrderIdRequest request);
         
@@ -88,17 +96,9 @@ namespace MOS.Server {
         System.Threading.Tasks.Task<MOS.Server.getFillsByOrderIdResponse> getFillsByOrderIdAsync(MOS.Server.getFillsByOrderIdRequest request);
         
         // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
-        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllPendingTasksRequest", ReplyAction="http://web.mos.com/MosServices/getAllPendingTasksResponse")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
-        MOS.Server.getAllPendingTasksResponse getAllPendingTasks(MOS.Server.getAllPendingTasksRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllPendingTasksRequest", ReplyAction="http://web.mos.com/MosServices/getAllPendingTasksResponse")]
-        System.Threading.Tasks.Task<MOS.Server.getAllPendingTasksResponse> getAllPendingTasksAsync(MOS.Server.getAllPendingTasksRequest request);
-        
-        // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
         [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllAllocationsRequest", ReplyAction="http://web.mos.com/MosServices/getAllAllocationsResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
         [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
         MOS.Server.getAllAllocationsResponse getAllAllocations(MOS.Server.getAllAllocationsRequest request);
         
@@ -108,6 +108,7 @@ namespace MOS.Server {
         // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
         [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getTasksByEntityIdRequest", ReplyAction="http://web.mos.com/MosServices/getTasksByEntityIdResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
         [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
         MOS.Server.getTasksByEntityIdResponse getTasksByEntityId(MOS.Server.getTasksByEntityIdRequest request);
         
@@ -115,8 +116,28 @@ namespace MOS.Server {
         System.Threading.Tasks.Task<MOS.Server.getTasksByEntityIdResponse> getTasksByEntityIdAsync(MOS.Server.getTasksByEntityIdRequest request);
         
         // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
+        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllPendingTasksRequest", ReplyAction="http://web.mos.com/MosServices/getAllPendingTasksResponse")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
+        [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
+        MOS.Server.getAllPendingTasksResponse getAllPendingTasks(MOS.Server.getAllPendingTasksRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllPendingTasksRequest", ReplyAction="http://web.mos.com/MosServices/getAllPendingTasksResponse")]
+        System.Threading.Tasks.Task<MOS.Server.getAllPendingTasksResponse> getAllPendingTasksAsync(MOS.Server.getAllPendingTasksRequest request);
+        
+        // CODEGEN: Parameter 'arg0' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
+        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/showWorkflowRequestRequest", ReplyAction="http://web.mos.com/MosServices/showWorkflowRequestResponse")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
+        MOS.Server.showWorkflowRequestResponse showWorkflowRequest(MOS.Server.showWorkflowRequestRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/showWorkflowRequestRequest", ReplyAction="http://web.mos.com/MosServices/showWorkflowRequestResponse")]
+        System.Threading.Tasks.Task<MOS.Server.showWorkflowRequestResponse> showWorkflowRequestAsync(MOS.Server.showWorkflowRequestRequest request);
+        
+        // CODEGEN: Parameter 'return' requires additional schema information that cannot be captured using the parameter mode. The specific attribute is 'System.Xml.Serialization.XmlElementAttribute'.
         [System.ServiceModel.OperationContractAttribute(Action="http://web.mos.com/MosServices/getAllocationsByAveragePriceGroupIdRequest", ReplyAction="http://web.mos.com/MosServices/getAllocationsByAveragePriceGroupIdResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        [System.ServiceModel.ServiceKnownTypeAttribute(typeof(request))]
         [return: System.ServiceModel.MessageParameterAttribute(Name="return")]
         MOS.Server.getAllocationsByAveragePriceGroupIdResponse getAllocationsByAveragePriceGroupId(MOS.Server.getAllocationsByAveragePriceGroupIdRequest request);
         
@@ -511,6 +532,359 @@ namespace MOS.Server {
         
         /// <remarks/>
         REFDATA,
+    }
+    
+    /// <remarks/>
+    [System.Xml.Serialization.XmlIncludeAttribute(typeof(cancelReplaceOrderRequest))]
+    [System.Xml.Serialization.XmlIncludeAttribute(typeof(cancelOrderRequest))]
+    [System.Xml.Serialization.XmlIncludeAttribute(typeof(newOrderRequest))]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.0.30319.34230")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://web.mos.com/")]
+    public abstract partial class request : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.0.30319.34230")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://web.mos.com/")]
+    public partial class cancelReplaceOrderRequest : request {
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.0.30319.34230")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://web.mos.com/")]
+    public partial class cancelOrderRequest : request {
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.0.30319.34230")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://web.mos.com/")]
+    public partial class newOrderRequest : request {
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.0.30319.34230")]
+    [System.SerializableAttribute()]
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.ComponentModel.DesignerCategoryAttribute("code")]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://web.mos.com/")]
+    public partial class fill : object, System.ComponentModel.INotifyPropertyChanged {
+        
+        private capacity capacityField;
+        
+        private bool capacityFieldSpecified;
+        
+        private long exchangeIdField;
+        
+        private decimal executedSharesField;
+        
+        private bool executedSharesFieldSpecified;
+        
+        private System.DateTime executionTimeField;
+        
+        private bool executionTimeFieldSpecified;
+        
+        private string externalRefField;
+        
+        private long fillIdField;
+        
+        private long instrumentIdField;
+        
+        private bool isOffMarketField;
+        
+        private long orderIdField;
+        
+        private decimal priceField;
+        
+        private bool priceFieldSpecified;
+        
+        private side sideField;
+        
+        private bool sideFieldSpecified;
+        
+        private int tradeDateField;
+        
+        private int versionField;
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=0)]
+        public capacity capacity {
+            get {
+                return this.capacityField;
+            }
+            set {
+                this.capacityField = value;
+                this.RaisePropertyChanged("capacity");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool capacitySpecified {
+            get {
+                return this.capacityFieldSpecified;
+            }
+            set {
+                this.capacityFieldSpecified = value;
+                this.RaisePropertyChanged("capacitySpecified");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=1)]
+        public long exchangeId {
+            get {
+                return this.exchangeIdField;
+            }
+            set {
+                this.exchangeIdField = value;
+                this.RaisePropertyChanged("exchangeId");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=2)]
+        public decimal executedShares {
+            get {
+                return this.executedSharesField;
+            }
+            set {
+                this.executedSharesField = value;
+                this.RaisePropertyChanged("executedShares");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool executedSharesSpecified {
+            get {
+                return this.executedSharesFieldSpecified;
+            }
+            set {
+                this.executedSharesFieldSpecified = value;
+                this.RaisePropertyChanged("executedSharesSpecified");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=3)]
+        public System.DateTime executionTime {
+            get {
+                return this.executionTimeField;
+            }
+            set {
+                this.executionTimeField = value;
+                this.RaisePropertyChanged("executionTime");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool executionTimeSpecified {
+            get {
+                return this.executionTimeFieldSpecified;
+            }
+            set {
+                this.executionTimeFieldSpecified = value;
+                this.RaisePropertyChanged("executionTimeSpecified");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=4)]
+        public string externalRef {
+            get {
+                return this.externalRefField;
+            }
+            set {
+                this.externalRefField = value;
+                this.RaisePropertyChanged("externalRef");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=5)]
+        public long fillId {
+            get {
+                return this.fillIdField;
+            }
+            set {
+                this.fillIdField = value;
+                this.RaisePropertyChanged("fillId");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=6)]
+        public long instrumentId {
+            get {
+                return this.instrumentIdField;
+            }
+            set {
+                this.instrumentIdField = value;
+                this.RaisePropertyChanged("instrumentId");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=7)]
+        public bool isOffMarket {
+            get {
+                return this.isOffMarketField;
+            }
+            set {
+                this.isOffMarketField = value;
+                this.RaisePropertyChanged("isOffMarket");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=8)]
+        public long orderId {
+            get {
+                return this.orderIdField;
+            }
+            set {
+                this.orderIdField = value;
+                this.RaisePropertyChanged("orderId");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=9)]
+        public decimal price {
+            get {
+                return this.priceField;
+            }
+            set {
+                this.priceField = value;
+                this.RaisePropertyChanged("price");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool priceSpecified {
+            get {
+                return this.priceFieldSpecified;
+            }
+            set {
+                this.priceFieldSpecified = value;
+                this.RaisePropertyChanged("priceSpecified");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=10)]
+        public side side {
+            get {
+                return this.sideField;
+            }
+            set {
+                this.sideField = value;
+                this.RaisePropertyChanged("side");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlIgnoreAttribute()]
+        public bool sideSpecified {
+            get {
+                return this.sideFieldSpecified;
+            }
+            set {
+                this.sideFieldSpecified = value;
+                this.RaisePropertyChanged("sideSpecified");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=11)]
+        public int tradeDate {
+            get {
+                return this.tradeDateField;
+            }
+            set {
+                this.tradeDateField = value;
+                this.RaisePropertyChanged("tradeDate");
+            }
+        }
+        
+        /// <remarks/>
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=12)]
+        public int version {
+            get {
+                return this.versionField;
+            }
+            set {
+                this.versionField = value;
+                this.RaisePropertyChanged("version");
+            }
+        }
+        
+        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
+        
+        protected void RaisePropertyChanged(string propertyName) {
+            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
+            if ((propertyChanged != null)) {
+                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
+            }
+        }
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.0.30319.34230")]
+    [System.SerializableAttribute()]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://web.mos.com/")]
+    public enum capacity {
+        
+        /// <remarks/>
+        Agency,
+        
+        /// <remarks/>
+        Principal,
+        
+        /// <remarks/>
+        Mixed,
+    }
+    
+    /// <remarks/>
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.0.30319.34230")]
+    [System.SerializableAttribute()]
+    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://web.mos.com/")]
+    public enum side {
+        
+        /// <remarks/>
+        B,
+        
+        /// <remarks/>
+        S,
+        
+        /// <remarks/>
+        SS,
+        
+        /// <remarks/>
+        SE,
     }
     
     /// <remarks/>
@@ -1019,311 +1393,6 @@ namespace MOS.Server {
         
         /// <remarks/>
         TBA,
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.0.30319.34230")]
-    [System.SerializableAttribute()]
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.ComponentModel.DesignerCategoryAttribute("code")]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://web.mos.com/")]
-    public partial class fill : object, System.ComponentModel.INotifyPropertyChanged {
-        
-        private capacity capacityField;
-        
-        private bool capacityFieldSpecified;
-        
-        private long exchangeIdField;
-        
-        private decimal executedSharesField;
-        
-        private bool executedSharesFieldSpecified;
-        
-        private System.DateTime executionTimeField;
-        
-        private bool executionTimeFieldSpecified;
-        
-        private string externalRefField;
-        
-        private long fillIdField;
-        
-        private long instrumentIdField;
-        
-        private bool isOffMarketField;
-        
-        private long orderIdField;
-        
-        private decimal priceField;
-        
-        private bool priceFieldSpecified;
-        
-        private side sideField;
-        
-        private bool sideFieldSpecified;
-        
-        private int tradeDateField;
-        
-        private int versionField;
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=0)]
-        public capacity capacity {
-            get {
-                return this.capacityField;
-            }
-            set {
-                this.capacityField = value;
-                this.RaisePropertyChanged("capacity");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlIgnoreAttribute()]
-        public bool capacitySpecified {
-            get {
-                return this.capacityFieldSpecified;
-            }
-            set {
-                this.capacityFieldSpecified = value;
-                this.RaisePropertyChanged("capacitySpecified");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=1)]
-        public long exchangeId {
-            get {
-                return this.exchangeIdField;
-            }
-            set {
-                this.exchangeIdField = value;
-                this.RaisePropertyChanged("exchangeId");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=2)]
-        public decimal executedShares {
-            get {
-                return this.executedSharesField;
-            }
-            set {
-                this.executedSharesField = value;
-                this.RaisePropertyChanged("executedShares");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlIgnoreAttribute()]
-        public bool executedSharesSpecified {
-            get {
-                return this.executedSharesFieldSpecified;
-            }
-            set {
-                this.executedSharesFieldSpecified = value;
-                this.RaisePropertyChanged("executedSharesSpecified");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=3)]
-        public System.DateTime executionTime {
-            get {
-                return this.executionTimeField;
-            }
-            set {
-                this.executionTimeField = value;
-                this.RaisePropertyChanged("executionTime");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlIgnoreAttribute()]
-        public bool executionTimeSpecified {
-            get {
-                return this.executionTimeFieldSpecified;
-            }
-            set {
-                this.executionTimeFieldSpecified = value;
-                this.RaisePropertyChanged("executionTimeSpecified");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=4)]
-        public string externalRef {
-            get {
-                return this.externalRefField;
-            }
-            set {
-                this.externalRefField = value;
-                this.RaisePropertyChanged("externalRef");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=5)]
-        public long fillId {
-            get {
-                return this.fillIdField;
-            }
-            set {
-                this.fillIdField = value;
-                this.RaisePropertyChanged("fillId");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=6)]
-        public long instrumentId {
-            get {
-                return this.instrumentIdField;
-            }
-            set {
-                this.instrumentIdField = value;
-                this.RaisePropertyChanged("instrumentId");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=7)]
-        public bool isOffMarket {
-            get {
-                return this.isOffMarketField;
-            }
-            set {
-                this.isOffMarketField = value;
-                this.RaisePropertyChanged("isOffMarket");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=8)]
-        public long orderId {
-            get {
-                return this.orderIdField;
-            }
-            set {
-                this.orderIdField = value;
-                this.RaisePropertyChanged("orderId");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=9)]
-        public decimal price {
-            get {
-                return this.priceField;
-            }
-            set {
-                this.priceField = value;
-                this.RaisePropertyChanged("price");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlIgnoreAttribute()]
-        public bool priceSpecified {
-            get {
-                return this.priceFieldSpecified;
-            }
-            set {
-                this.priceFieldSpecified = value;
-                this.RaisePropertyChanged("priceSpecified");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=10)]
-        public side side {
-            get {
-                return this.sideField;
-            }
-            set {
-                this.sideField = value;
-                this.RaisePropertyChanged("side");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlIgnoreAttribute()]
-        public bool sideSpecified {
-            get {
-                return this.sideFieldSpecified;
-            }
-            set {
-                this.sideFieldSpecified = value;
-                this.RaisePropertyChanged("sideSpecified");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=11)]
-        public int tradeDate {
-            get {
-                return this.tradeDateField;
-            }
-            set {
-                this.tradeDateField = value;
-                this.RaisePropertyChanged("tradeDate");
-            }
-        }
-        
-        /// <remarks/>
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, Order=12)]
-        public int version {
-            get {
-                return this.versionField;
-            }
-            set {
-                this.versionField = value;
-                this.RaisePropertyChanged("version");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName) {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null)) {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.0.30319.34230")]
-    [System.SerializableAttribute()]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://web.mos.com/")]
-    public enum capacity {
-        
-        /// <remarks/>
-        Agency,
-        
-        /// <remarks/>
-        Principal,
-        
-        /// <remarks/>
-        Mixed,
-    }
-    
-    /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Xml", "4.0.30319.34230")]
-    [System.SerializableAttribute()]
-    [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://web.mos.com/")]
-    public enum side {
-        
-        /// <remarks/>
-        B,
-        
-        /// <remarks/>
-        S,
-        
-        /// <remarks/>
-        SS,
-        
-        /// <remarks/>
-        SE,
     }
     
     /// <remarks/>
@@ -2010,17 +2079,17 @@ namespace MOS.Server {
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
     [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="getAllFills", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
-    internal partial class getAllFillsRequest {
+    [System.ServiceModel.MessageContractAttribute(WrapperName="getOrdersByIds", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
+    internal partial class getOrdersByIdsRequest {
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=0)]
-        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public int arg0;
+        [System.Xml.Serialization.XmlElementAttribute("arg0", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=true)]
+        public System.Nullable<long>[] arg0;
         
-        public getAllFillsRequest() {
+        public getOrdersByIdsRequest() {
         }
         
-        public getAllFillsRequest(int arg0) {
+        public getOrdersByIdsRequest(System.Nullable<long>[] arg0) {
             this.arg0 = arg0;
         }
     }
@@ -2028,17 +2097,17 @@ namespace MOS.Server {
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
     [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="getAllFillsResponse", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
-    internal partial class getAllFillsResponse {
+    [System.ServiceModel.MessageContractAttribute(WrapperName="getOrdersByIdsResponse", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
+    internal partial class getOrdersByIdsResponse {
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute("return", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=true)]
-        public MOS.Server.fill[] @return;
+        public MOS.Server.order[] @return;
         
-        public getAllFillsResponse() {
+        public getOrdersByIdsResponse() {
         }
         
-        public getAllFillsResponse(MOS.Server.fill[] @return) {
+        public getOrdersByIdsResponse(MOS.Server.order[] @return) {
             this.@return = @return;
         }
     }
@@ -2118,42 +2187,6 @@ namespace MOS.Server {
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
     [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="getOrdersByIds", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
-    internal partial class getOrdersByIdsRequest {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=0)]
-        [System.Xml.Serialization.XmlElementAttribute("arg0", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=true)]
-        public System.Nullable<long>[] arg0;
-        
-        public getOrdersByIdsRequest() {
-        }
-        
-        public getOrdersByIdsRequest(System.Nullable<long>[] arg0) {
-            this.arg0 = arg0;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="getOrdersByIdsResponse", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
-    internal partial class getOrdersByIdsResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=0)]
-        [System.Xml.Serialization.XmlElementAttribute("return", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=true)]
-        public MOS.Server.order[] @return;
-        
-        public getOrdersByIdsResponse() {
-        }
-        
-        public getOrdersByIdsResponse(MOS.Server.order[] @return) {
-            this.@return = @return;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
     [System.ServiceModel.MessageContractAttribute(WrapperName="getFillById", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
     internal partial class getFillByIdRequest {
         
@@ -2190,6 +2223,42 @@ namespace MOS.Server {
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
     [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="getAllFills", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
+    internal partial class getAllFillsRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=0)]
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
+        public int arg0;
+        
+        public getAllFillsRequest() {
+        }
+        
+        public getAllFillsRequest(int arg0) {
+            this.arg0 = arg0;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="getAllFillsResponse", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
+    internal partial class getAllFillsResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=0)]
+        [System.Xml.Serialization.XmlElementAttribute("return", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=true)]
+        public MOS.Server.fill[] @return;
+        
+        public getAllFillsResponse() {
+        }
+        
+        public getAllFillsResponse(MOS.Server.fill[] @return) {
+            this.@return = @return;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
     [System.ServiceModel.MessageContractAttribute(WrapperName="getFillsByOrderId", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
     internal partial class getFillsByOrderIdRequest {
         
@@ -2219,34 +2288,6 @@ namespace MOS.Server {
         }
         
         public getFillsByOrderIdResponse(MOS.Server.fill[] @return) {
-            this.@return = @return;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="getAllPendingTasks", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
-    internal partial class getAllPendingTasksRequest {
-        
-        public getAllPendingTasksRequest() {
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="getAllPendingTasksResponse", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
-    internal partial class getAllPendingTasksResponse {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=0)]
-        [System.Xml.Serialization.XmlElementAttribute("return", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=true)]
-        public MOS.Server.task[] @return;
-        
-        public getAllPendingTasksResponse() {
-        }
-        
-        public getAllPendingTasksResponse(MOS.Server.task[] @return) {
             this.@return = @return;
         }
     }
@@ -2325,6 +2366,72 @@ namespace MOS.Server {
         
         public getTasksByEntityIdResponse(MOS.Server.task[] @return) {
             this.@return = @return;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="getAllPendingTasks", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
+    internal partial class getAllPendingTasksRequest {
+        
+        public getAllPendingTasksRequest() {
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="getAllPendingTasksResponse", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
+    internal partial class getAllPendingTasksResponse {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=0)]
+        [System.Xml.Serialization.XmlElementAttribute("return", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=true)]
+        public MOS.Server.task[] @return;
+        
+        public getAllPendingTasksResponse() {
+        }
+        
+        public getAllPendingTasksResponse(MOS.Server.task[] @return) {
+            this.@return = @return;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="showWorkflowRequest", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
+    internal partial class showWorkflowRequestRequest {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=0)]
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
+        public MOS.Server.newOrderRequest arg0;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=1)]
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
+        public MOS.Server.cancelOrderRequest arg1;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://web.mos.com/", Order=2)]
+        [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
+        public MOS.Server.cancelReplaceOrderRequest arg2;
+        
+        public showWorkflowRequestRequest() {
+        }
+        
+        public showWorkflowRequestRequest(MOS.Server.newOrderRequest arg0, MOS.Server.cancelOrderRequest arg1, MOS.Server.cancelReplaceOrderRequest arg2) {
+            this.arg0 = arg0;
+            this.arg1 = arg1;
+            this.arg2 = arg2;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.ServiceModel", "4.0.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="showWorkflowRequestResponse", WrapperNamespace="http://web.mos.com/", IsWrapped=true)]
+    internal partial class showWorkflowRequestResponse {
+        
+        public showWorkflowRequestResponse() {
         }
     }
     
@@ -2438,26 +2545,26 @@ namespace MOS.Server {
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        MOS.Server.getAllFillsResponse MOS.Server.MosServices.getAllFills(MOS.Server.getAllFillsRequest request) {
-            return base.Channel.getAllFills(request);
+        MOS.Server.getOrdersByIdsResponse MOS.Server.MosServices.getOrdersByIds(MOS.Server.getOrdersByIdsRequest request) {
+            return base.Channel.getOrdersByIds(request);
         }
         
-        public MOS.Server.fill[] getAllFills(int arg0) {
-            MOS.Server.getAllFillsRequest inValue = new MOS.Server.getAllFillsRequest();
+        public MOS.Server.order[] getOrdersByIds(System.Nullable<long>[] arg0) {
+            MOS.Server.getOrdersByIdsRequest inValue = new MOS.Server.getOrdersByIdsRequest();
             inValue.arg0 = arg0;
-            MOS.Server.getAllFillsResponse retVal = ((MOS.Server.MosServices)(this)).getAllFills(inValue);
+            MOS.Server.getOrdersByIdsResponse retVal = ((MOS.Server.MosServices)(this)).getOrdersByIds(inValue);
             return retVal.@return;
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MOS.Server.getAllFillsResponse> MOS.Server.MosServices.getAllFillsAsync(MOS.Server.getAllFillsRequest request) {
-            return base.Channel.getAllFillsAsync(request);
+        System.Threading.Tasks.Task<MOS.Server.getOrdersByIdsResponse> MOS.Server.MosServices.getOrdersByIdsAsync(MOS.Server.getOrdersByIdsRequest request) {
+            return base.Channel.getOrdersByIdsAsync(request);
         }
         
-        public System.Threading.Tasks.Task<MOS.Server.getAllFillsResponse> getAllFillsAsync(int arg0) {
-            MOS.Server.getAllFillsRequest inValue = new MOS.Server.getAllFillsRequest();
+        public System.Threading.Tasks.Task<MOS.Server.getOrdersByIdsResponse> getOrdersByIdsAsync(System.Nullable<long>[] arg0) {
+            MOS.Server.getOrdersByIdsRequest inValue = new MOS.Server.getOrdersByIdsRequest();
             inValue.arg0 = arg0;
-            return ((MOS.Server.MosServices)(this)).getAllFillsAsync(inValue);
+            return ((MOS.Server.MosServices)(this)).getOrdersByIdsAsync(inValue);
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
@@ -2507,29 +2614,6 @@ namespace MOS.Server {
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        MOS.Server.getOrdersByIdsResponse MOS.Server.MosServices.getOrdersByIds(MOS.Server.getOrdersByIdsRequest request) {
-            return base.Channel.getOrdersByIds(request);
-        }
-        
-        public MOS.Server.order[] getOrdersByIds(System.Nullable<long>[] arg0) {
-            MOS.Server.getOrdersByIdsRequest inValue = new MOS.Server.getOrdersByIdsRequest();
-            inValue.arg0 = arg0;
-            MOS.Server.getOrdersByIdsResponse retVal = ((MOS.Server.MosServices)(this)).getOrdersByIds(inValue);
-            return retVal.@return;
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MOS.Server.getOrdersByIdsResponse> MOS.Server.MosServices.getOrdersByIdsAsync(MOS.Server.getOrdersByIdsRequest request) {
-            return base.Channel.getOrdersByIdsAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MOS.Server.getOrdersByIdsResponse> getOrdersByIdsAsync(System.Nullable<long>[] arg0) {
-            MOS.Server.getOrdersByIdsRequest inValue = new MOS.Server.getOrdersByIdsRequest();
-            inValue.arg0 = arg0;
-            return ((MOS.Server.MosServices)(this)).getOrdersByIdsAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
         MOS.Server.getFillByIdResponse MOS.Server.MosServices.getFillById(MOS.Server.getFillByIdRequest request) {
             return base.Channel.getFillById(request);
         }
@@ -2553,6 +2637,29 @@ namespace MOS.Server {
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        MOS.Server.getAllFillsResponse MOS.Server.MosServices.getAllFills(MOS.Server.getAllFillsRequest request) {
+            return base.Channel.getAllFills(request);
+        }
+        
+        public MOS.Server.fill[] getAllFills(int arg0) {
+            MOS.Server.getAllFillsRequest inValue = new MOS.Server.getAllFillsRequest();
+            inValue.arg0 = arg0;
+            MOS.Server.getAllFillsResponse retVal = ((MOS.Server.MosServices)(this)).getAllFills(inValue);
+            return retVal.@return;
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MOS.Server.getAllFillsResponse> MOS.Server.MosServices.getAllFillsAsync(MOS.Server.getAllFillsRequest request) {
+            return base.Channel.getAllFillsAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MOS.Server.getAllFillsResponse> getAllFillsAsync(int arg0) {
+            MOS.Server.getAllFillsRequest inValue = new MOS.Server.getAllFillsRequest();
+            inValue.arg0 = arg0;
+            return ((MOS.Server.MosServices)(this)).getAllFillsAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
         MOS.Server.getFillsByOrderIdResponse MOS.Server.MosServices.getFillsByOrderId(MOS.Server.getFillsByOrderIdRequest request) {
             return base.Channel.getFillsByOrderId(request);
         }
@@ -2573,27 +2680,6 @@ namespace MOS.Server {
             MOS.Server.getFillsByOrderIdRequest inValue = new MOS.Server.getFillsByOrderIdRequest();
             inValue.arg0 = arg0;
             return ((MOS.Server.MosServices)(this)).getFillsByOrderIdAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        MOS.Server.getAllPendingTasksResponse MOS.Server.MosServices.getAllPendingTasks(MOS.Server.getAllPendingTasksRequest request) {
-            return base.Channel.getAllPendingTasks(request);
-        }
-        
-        public MOS.Server.task[] getAllPendingTasks() {
-            MOS.Server.getAllPendingTasksRequest inValue = new MOS.Server.getAllPendingTasksRequest();
-            MOS.Server.getAllPendingTasksResponse retVal = ((MOS.Server.MosServices)(this)).getAllPendingTasks(inValue);
-            return retVal.@return;
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MOS.Server.getAllPendingTasksResponse> MOS.Server.MosServices.getAllPendingTasksAsync(MOS.Server.getAllPendingTasksRequest request) {
-            return base.Channel.getAllPendingTasksAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MOS.Server.getAllPendingTasksResponse> getAllPendingTasksAsync() {
-            MOS.Server.getAllPendingTasksRequest inValue = new MOS.Server.getAllPendingTasksRequest();
-            return ((MOS.Server.MosServices)(this)).getAllPendingTasksAsync(inValue);
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
@@ -2642,6 +2728,53 @@ namespace MOS.Server {
             inValue.arg0 = arg0;
             inValue.arg1 = arg1;
             return ((MOS.Server.MosServices)(this)).getTasksByEntityIdAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        MOS.Server.getAllPendingTasksResponse MOS.Server.MosServices.getAllPendingTasks(MOS.Server.getAllPendingTasksRequest request) {
+            return base.Channel.getAllPendingTasks(request);
+        }
+        
+        public MOS.Server.task[] getAllPendingTasks() {
+            MOS.Server.getAllPendingTasksRequest inValue = new MOS.Server.getAllPendingTasksRequest();
+            MOS.Server.getAllPendingTasksResponse retVal = ((MOS.Server.MosServices)(this)).getAllPendingTasks(inValue);
+            return retVal.@return;
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MOS.Server.getAllPendingTasksResponse> MOS.Server.MosServices.getAllPendingTasksAsync(MOS.Server.getAllPendingTasksRequest request) {
+            return base.Channel.getAllPendingTasksAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MOS.Server.getAllPendingTasksResponse> getAllPendingTasksAsync() {
+            MOS.Server.getAllPendingTasksRequest inValue = new MOS.Server.getAllPendingTasksRequest();
+            return ((MOS.Server.MosServices)(this)).getAllPendingTasksAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        MOS.Server.showWorkflowRequestResponse MOS.Server.MosServices.showWorkflowRequest(MOS.Server.showWorkflowRequestRequest request) {
+            return base.Channel.showWorkflowRequest(request);
+        }
+        
+        public void showWorkflowRequest(MOS.Server.newOrderRequest arg0, MOS.Server.cancelOrderRequest arg1, MOS.Server.cancelReplaceOrderRequest arg2) {
+            MOS.Server.showWorkflowRequestRequest inValue = new MOS.Server.showWorkflowRequestRequest();
+            inValue.arg0 = arg0;
+            inValue.arg1 = arg1;
+            inValue.arg2 = arg2;
+            MOS.Server.showWorkflowRequestResponse retVal = ((MOS.Server.MosServices)(this)).showWorkflowRequest(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MOS.Server.showWorkflowRequestResponse> MOS.Server.MosServices.showWorkflowRequestAsync(MOS.Server.showWorkflowRequestRequest request) {
+            return base.Channel.showWorkflowRequestAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MOS.Server.showWorkflowRequestResponse> showWorkflowRequestAsync(MOS.Server.newOrderRequest arg0, MOS.Server.cancelOrderRequest arg1, MOS.Server.cancelReplaceOrderRequest arg2) {
+            MOS.Server.showWorkflowRequestRequest inValue = new MOS.Server.showWorkflowRequestRequest();
+            inValue.arg0 = arg0;
+            inValue.arg1 = arg1;
+            inValue.arg2 = arg2;
+            return ((MOS.Server.MosServices)(this)).showWorkflowRequestAsync(inValue);
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]

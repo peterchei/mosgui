@@ -15,6 +15,9 @@ namespace MOS.Model
     public class WorkflowGridModel
     {
         public ICollectionView Orders { get; private set; }
+
+   
+
         public ICollectionView GroupedOrders { get; private set; }
         public ICollectionView Countries { get; private set; }
 
