@@ -187,3 +187,5 @@ FakesAssemblies/
 GeneratedArtifacts/
 _Pvt_Extensions/
 ModelManifest.xml
+/3rd/Apache.NMS-1.7.0-bin
+/3rd/Apache.NMS.ActiveMQ-1.7.0-bin
