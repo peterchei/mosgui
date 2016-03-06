@@ -97,6 +97,16 @@
       <xs:element name="version" type="xs:int" />
     </xs:sequence>
   </xs:complexType>
+  <xs:complexType name="getAllocationsByAveragePriceGroupId">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:long" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="getAllocationsByAveragePriceGroupIdResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:allocation" />
+    </xs:sequence>
+  </xs:complexType>
   <xs:complexType name="getOrder">
     <xs:sequence>
       <xs:element name="arg0" type="xs:long" />
@@ -114,6 +124,7 @@
       <xs:element minOccurs="0" name="capacity" type="tns:capacity" />
       <xs:element name="clientId" type="xs:long" />
       <xs:element minOccurs="0" name="commission" type="xs:decimal" />
+      <xs:element minOccurs="0" name="commissionAmount" type="xs:decimal" />
       <xs:element minOccurs="0" name="commissionType" type="tns:commissionType" />
       <xs:element minOccurs="0" name="currency" type="xs:string" />
       <xs:element name="exchangeId" type="xs:long" />
@@ -121,7 +132,7 @@
       <xs:element minOccurs="0" name="executionRegion" type="xs:string" />
       <xs:element minOccurs="0" name="flowType" type="tns:flowType" />
       <xs:element minOccurs="0" name="foOrderRef" type="xs:string" />
-      <xs:element minOccurs="0" name="frontOfficeComment" type="xs:decimal" />
+      <xs:element minOccurs="0" name="frontOfficeComment" type="xs:string" />
       <xs:element minOccurs="0" name="fxDirection" type="xs:string" />
       <xs:element minOccurs="0" name="fxRate" type="xs:decimal" />
       <xs:element name="instrumentId" type="xs:long" />
@@ -138,16 +149,6 @@
       <xs:element name="tradeDate" type="xs:int" />
       <xs:element minOccurs="0" name="traderId" type="xs:string" />
       <xs:element name="version" type="xs:int" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getAllocationsByAveragePriceGroupId">
-    <xs:sequence>
-      <xs:element name="arg0" type="xs:long" />
-    </xs:sequence>
-  </xs:complexType>
-  <xs:complexType name="getAllocationsByAveragePriceGroupIdResponse">
-    <xs:sequence>
-      <xs:element minOccurs="0" maxOccurs="unbounded" name="return" nillable="true" type="tns:allocation" />
     </xs:sequence>
   </xs:complexType>
   <xs:complexType name="getFillById">
@@ -363,6 +364,7 @@
       <xs:enumeration value="NONE" />
       <xs:enumeration value="ERROR" />
       <xs:enumeration value="VERIFIED" />
+      <xs:enumeration value="OPENED" />
       <xs:enumeration value="FILLED" />
       <xs:enumeration value="CLOSED" />
       <xs:enumeration value="CANCELLED" />

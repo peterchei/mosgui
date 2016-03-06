@@ -18,7 +18,7 @@
             </Grid.RowDefinitions>
             <GridSplitter HorizontalAlignment="Stretch" Grid.ColumnSpan="4"  Grid.Row="2"/>
             <DataGrid Margin="5,30,5,8" Grid.Row="1" Grid.Column="1" ItemsSource="{Binding Orders}" AutoGenerateColumns="True"/>
-            <DataGrid Margin="0,30,5,8" Grid.Column="3" Grid.Row="1" ItemsSource="{Binding Allocations}" AutoGenerateColumns="True" />
+            <DataGrid Margin="0,30,5,8" Grid.Column="3" Grid.Row="1" ItemsSource="{Binding OrrderQty}" AutoGenerateColumns="True" />
             <TabControl Grid.Row="3" Grid.ColumnSpan="4">
 
                 <TabItem Header="Blocks">

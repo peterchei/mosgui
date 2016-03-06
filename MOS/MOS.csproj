@@ -53,10 +53,10 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Apache.NMS">
-      <HintPath>..\3rd\Apache.NMS-1.7.0-bin\net-4.0\release\Apache.NMS.dll</HintPath>
+      <HintPath>..\..\..\..\..\DevTools\Apache.NMS-1.7.1-bin\net-4.0\release\Apache.NMS.dll</HintPath>
     </Reference>
     <Reference Include="Apache.NMS.ActiveMQ">
-      <HintPath>..\3rd\Apache.NMS.ActiveMQ-1.7.0-bin\build\net-4.0\release\Apache.NMS.ActiveMQ.dll</HintPath>
+      <HintPath>..\..\..\..\..\DevTools\Apache.NMS.ActiveMQ-1.7.1-bin\build\net-4.0\release\Apache.NMS.ActiveMQ.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Data" />
@@ -91,6 +91,9 @@
     <Compile Include="View\CounterPartyFinderWindow.xaml.cs">
       <DependentUpon>CounterPartyFinderWindow.xaml</DependentUpon>
     </Compile>
+    <Compile Include="View\ReportWindow.xaml.cs">
+      <DependentUpon>ReportWindow.xaml</DependentUpon>
+    </Compile>
     <Compile Include="View\SubAccountSelectionWindow.xaml.cs">
       <DependentUpon>SubAccountSelectionWindow.xaml</DependentUpon>
     </Compile>
@@ -114,6 +117,10 @@
       <DependentUpon>ExecutionManagementWindow.xaml</DependentUpon>
     </Compile>
     <Page Include="View\CounterPartyFinderWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\ReportWindow.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

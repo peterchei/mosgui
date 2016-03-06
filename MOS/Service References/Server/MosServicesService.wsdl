@@ -5,11 +5,11 @@
       <xsd:import schemaLocation="http://localhost:9001/mos?xsd=1" namespace="http://web.mos.com/" />
     </xsd:schema>
   </types>
-  <message name="getTask">
-    <part name="parameters" element="tns:getTask" />
+  <message name="getAllocationsByAveragePriceGroupId">
+    <part name="parameters" element="tns:getAllocationsByAveragePriceGroupId" />
   </message>
-  <message name="getTaskResponse">
-    <part name="parameters" element="tns:getTaskResponse" />
+  <message name="getAllocationsByAveragePriceGroupIdResponse">
+    <part name="parameters" element="tns:getAllocationsByAveragePriceGroupIdResponse" />
   </message>
   <message name="getOrder">
     <part name="parameters" element="tns:getOrder" />
@@ -17,29 +17,11 @@
   <message name="getOrderResponse">
     <part name="parameters" element="tns:getOrderResponse" />
   </message>
-  <message name="getOrdersByIds">
-    <part name="parameters" element="tns:getOrdersByIds" />
-  </message>
-  <message name="getOrdersByIdsResponse">
-    <part name="parameters" element="tns:getOrdersByIdsResponse" />
-  </message>
   <message name="getAllocation">
     <part name="parameters" element="tns:getAllocation" />
   </message>
   <message name="getAllocationResponse">
     <part name="parameters" element="tns:getAllocationResponse" />
-  </message>
-  <message name="getAllOrders">
-    <part name="parameters" element="tns:getAllOrders" />
-  </message>
-  <message name="getAllOrdersResponse">
-    <part name="parameters" element="tns:getAllOrdersResponse" />
-  </message>
-  <message name="getFillById">
-    <part name="parameters" element="tns:getFillById" />
-  </message>
-  <message name="getFillByIdResponse">
-    <part name="parameters" element="tns:getFillByIdResponse" />
   </message>
   <message name="getAllFills">
     <part name="parameters" element="tns:getAllFills" />
@@ -47,23 +29,35 @@
   <message name="getAllFillsResponse">
     <part name="parameters" element="tns:getAllFillsResponse" />
   </message>
+  <message name="getAllOrders">
+    <part name="parameters" element="tns:getAllOrders" />
+  </message>
+  <message name="getAllOrdersResponse">
+    <part name="parameters" element="tns:getAllOrdersResponse" />
+  </message>
+  <message name="getOrdersByIds">
+    <part name="parameters" element="tns:getOrdersByIds" />
+  </message>
+  <message name="getOrdersByIdsResponse">
+    <part name="parameters" element="tns:getOrdersByIdsResponse" />
+  </message>
+  <message name="getFillById">
+    <part name="parameters" element="tns:getFillById" />
+  </message>
+  <message name="getFillByIdResponse">
+    <part name="parameters" element="tns:getFillByIdResponse" />
+  </message>
+  <message name="getTask">
+    <part name="parameters" element="tns:getTask" />
+  </message>
+  <message name="getTaskResponse">
+    <part name="parameters" element="tns:getTaskResponse" />
+  </message>
   <message name="getFillsByOrderId">
     <part name="parameters" element="tns:getFillsByOrderId" />
   </message>
   <message name="getFillsByOrderIdResponse">
     <part name="parameters" element="tns:getFillsByOrderIdResponse" />
-  </message>
-  <message name="getAllAllocations">
-    <part name="parameters" element="tns:getAllAllocations" />
-  </message>
-  <message name="getAllAllocationsResponse">
-    <part name="parameters" element="tns:getAllAllocationsResponse" />
-  </message>
-  <message name="getTasksByEntityId">
-    <part name="parameters" element="tns:getTasksByEntityId" />
-  </message>
-  <message name="getTasksByEntityIdResponse">
-    <part name="parameters" element="tns:getTasksByEntityIdResponse" />
   </message>
   <message name="getAllPendingTasks">
     <part name="parameters" element="tns:getAllPendingTasks" />
@@ -71,75 +65,81 @@
   <message name="getAllPendingTasksResponse">
     <part name="parameters" element="tns:getAllPendingTasksResponse" />
   </message>
+  <message name="getAllAllocations">
+    <part name="parameters" element="tns:getAllAllocations" />
+  </message>
+  <message name="getAllAllocationsResponse">
+    <part name="parameters" element="tns:getAllAllocationsResponse" />
+  </message>
   <message name="showWorkflowRequest">
     <part name="parameters" element="tns:showWorkflowRequest" />
   </message>
   <message name="showWorkflowRequestResponse">
     <part name="parameters" element="tns:showWorkflowRequestResponse" />
   </message>
-  <message name="getAllocationsByAveragePriceGroupId">
-    <part name="parameters" element="tns:getAllocationsByAveragePriceGroupId" />
+  <message name="getTasksByEntityId">
+    <part name="parameters" element="tns:getTasksByEntityId" />
   </message>
-  <message name="getAllocationsByAveragePriceGroupIdResponse">
-    <part name="parameters" element="tns:getAllocationsByAveragePriceGroupIdResponse" />
+  <message name="getTasksByEntityIdResponse">
+    <part name="parameters" element="tns:getTasksByEntityIdResponse" />
   </message>
   <portType name="MosServices">
-    <operation name="getTask">
-      <input wsam:Action="http://web.mos.com/MosServices/getTaskRequest" message="tns:getTask" />
-      <output wsam:Action="http://web.mos.com/MosServices/getTaskResponse" message="tns:getTaskResponse" />
+    <operation name="getAllocationsByAveragePriceGroupId">
+      <input wsam:Action="http://web.mos.com/MosServices/getAllocationsByAveragePriceGroupIdRequest" message="tns:getAllocationsByAveragePriceGroupId" />
+      <output wsam:Action="http://web.mos.com/MosServices/getAllocationsByAveragePriceGroupIdResponse" message="tns:getAllocationsByAveragePriceGroupIdResponse" />
     </operation>
     <operation name="getOrder">
       <input wsam:Action="http://web.mos.com/MosServices/getOrderRequest" message="tns:getOrder" />
       <output wsam:Action="http://web.mos.com/MosServices/getOrderResponse" message="tns:getOrderResponse" />
     </operation>
-    <operation name="getOrdersByIds">
-      <input wsam:Action="http://web.mos.com/MosServices/getOrdersByIdsRequest" message="tns:getOrdersByIds" />
-      <output wsam:Action="http://web.mos.com/MosServices/getOrdersByIdsResponse" message="tns:getOrdersByIdsResponse" />
-    </operation>
     <operation name="getAllocation">
       <input wsam:Action="http://web.mos.com/MosServices/getAllocationRequest" message="tns:getAllocation" />
       <output wsam:Action="http://web.mos.com/MosServices/getAllocationResponse" message="tns:getAllocationResponse" />
-    </operation>
-    <operation name="getAllOrders">
-      <input wsam:Action="http://web.mos.com/MosServices/getAllOrdersRequest" message="tns:getAllOrders" />
-      <output wsam:Action="http://web.mos.com/MosServices/getAllOrdersResponse" message="tns:getAllOrdersResponse" />
-    </operation>
-    <operation name="getFillById">
-      <input wsam:Action="http://web.mos.com/MosServices/getFillByIdRequest" message="tns:getFillById" />
-      <output wsam:Action="http://web.mos.com/MosServices/getFillByIdResponse" message="tns:getFillByIdResponse" />
     </operation>
     <operation name="getAllFills">
       <input wsam:Action="http://web.mos.com/MosServices/getAllFillsRequest" message="tns:getAllFills" />
       <output wsam:Action="http://web.mos.com/MosServices/getAllFillsResponse" message="tns:getAllFillsResponse" />
     </operation>
+    <operation name="getAllOrders">
+      <input wsam:Action="http://web.mos.com/MosServices/getAllOrdersRequest" message="tns:getAllOrders" />
+      <output wsam:Action="http://web.mos.com/MosServices/getAllOrdersResponse" message="tns:getAllOrdersResponse" />
+    </operation>
+    <operation name="getOrdersByIds">
+      <input wsam:Action="http://web.mos.com/MosServices/getOrdersByIdsRequest" message="tns:getOrdersByIds" />
+      <output wsam:Action="http://web.mos.com/MosServices/getOrdersByIdsResponse" message="tns:getOrdersByIdsResponse" />
+    </operation>
+    <operation name="getFillById">
+      <input wsam:Action="http://web.mos.com/MosServices/getFillByIdRequest" message="tns:getFillById" />
+      <output wsam:Action="http://web.mos.com/MosServices/getFillByIdResponse" message="tns:getFillByIdResponse" />
+    </operation>
+    <operation name="getTask">
+      <input wsam:Action="http://web.mos.com/MosServices/getTaskRequest" message="tns:getTask" />
+      <output wsam:Action="http://web.mos.com/MosServices/getTaskResponse" message="tns:getTaskResponse" />
+    </operation>
     <operation name="getFillsByOrderId">
       <input wsam:Action="http://web.mos.com/MosServices/getFillsByOrderIdRequest" message="tns:getFillsByOrderId" />
       <output wsam:Action="http://web.mos.com/MosServices/getFillsByOrderIdResponse" message="tns:getFillsByOrderIdResponse" />
-    </operation>
-    <operation name="getAllAllocations">
-      <input wsam:Action="http://web.mos.com/MosServices/getAllAllocationsRequest" message="tns:getAllAllocations" />
-      <output wsam:Action="http://web.mos.com/MosServices/getAllAllocationsResponse" message="tns:getAllAllocationsResponse" />
-    </operation>
-    <operation name="getTasksByEntityId">
-      <input wsam:Action="http://web.mos.com/MosServices/getTasksByEntityIdRequest" message="tns:getTasksByEntityId" />
-      <output wsam:Action="http://web.mos.com/MosServices/getTasksByEntityIdResponse" message="tns:getTasksByEntityIdResponse" />
     </operation>
     <operation name="getAllPendingTasks">
       <input wsam:Action="http://web.mos.com/MosServices/getAllPendingTasksRequest" message="tns:getAllPendingTasks" />
       <output wsam:Action="http://web.mos.com/MosServices/getAllPendingTasksResponse" message="tns:getAllPendingTasksResponse" />
     </operation>
+    <operation name="getAllAllocations">
+      <input wsam:Action="http://web.mos.com/MosServices/getAllAllocationsRequest" message="tns:getAllAllocations" />
+      <output wsam:Action="http://web.mos.com/MosServices/getAllAllocationsResponse" message="tns:getAllAllocationsResponse" />
+    </operation>
     <operation name="showWorkflowRequest">
       <input wsam:Action="http://web.mos.com/MosServices/showWorkflowRequestRequest" message="tns:showWorkflowRequest" />
       <output wsam:Action="http://web.mos.com/MosServices/showWorkflowRequestResponse" message="tns:showWorkflowRequestResponse" />
     </operation>
-    <operation name="getAllocationsByAveragePriceGroupId">
-      <input wsam:Action="http://web.mos.com/MosServices/getAllocationsByAveragePriceGroupIdRequest" message="tns:getAllocationsByAveragePriceGroupId" />
-      <output wsam:Action="http://web.mos.com/MosServices/getAllocationsByAveragePriceGroupIdResponse" message="tns:getAllocationsByAveragePriceGroupIdResponse" />
+    <operation name="getTasksByEntityId">
+      <input wsam:Action="http://web.mos.com/MosServices/getTasksByEntityIdRequest" message="tns:getTasksByEntityId" />
+      <output wsam:Action="http://web.mos.com/MosServices/getTasksByEntityIdResponse" message="tns:getTasksByEntityIdResponse" />
     </operation>
   </portType>
   <binding name="MosServicesPortBinding" type="tns:MosServices">
     <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
-    <operation name="getTask">
+    <operation name="getAllocationsByAveragePriceGroupId">
       <soap:operation soapAction="" />
       <input>
         <soap:body use="literal" />
@@ -157,34 +157,7 @@
         <soap:body use="literal" />
       </output>
     </operation>
-    <operation name="getOrdersByIds">
-      <soap:operation soapAction="" />
-      <input>
-        <soap:body use="literal" />
-      </input>
-      <output>
-        <soap:body use="literal" />
-      </output>
-    </operation>
     <operation name="getAllocation">
-      <soap:operation soapAction="" />
-      <input>
-        <soap:body use="literal" />
-      </input>
-      <output>
-        <soap:body use="literal" />
-      </output>
-    </operation>
-    <operation name="getAllOrders">
-      <soap:operation soapAction="" />
-      <input>
-        <soap:body use="literal" />
-      </input>
-      <output>
-        <soap:body use="literal" />
-      </output>
-    </operation>
-    <operation name="getFillById">
       <soap:operation soapAction="" />
       <input>
         <soap:body use="literal" />
@@ -202,25 +175,43 @@
         <soap:body use="literal" />
       </output>
     </operation>
+    <operation name="getAllOrders">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getOrdersByIds">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getFillById">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="getTask">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
     <operation name="getFillsByOrderId">
-      <soap:operation soapAction="" />
-      <input>
-        <soap:body use="literal" />
-      </input>
-      <output>
-        <soap:body use="literal" />
-      </output>
-    </operation>
-    <operation name="getAllAllocations">
-      <soap:operation soapAction="" />
-      <input>
-        <soap:body use="literal" />
-      </input>
-      <output>
-        <soap:body use="literal" />
-      </output>
-    </operation>
-    <operation name="getTasksByEntityId">
       <soap:operation soapAction="" />
       <input>
         <soap:body use="literal" />
@@ -238,6 +229,15 @@
         <soap:body use="literal" />
       </output>
     </operation>
+    <operation name="getAllAllocations">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
     <operation name="showWorkflowRequest">
       <soap:operation soapAction="" />
       <input>
@@ -247,7 +247,7 @@
         <soap:body use="literal" />
       </output>
     </operation>
-    <operation name="getAllocationsByAveragePriceGroupId">
+    <operation name="getTasksByEntityId">
       <soap:operation soapAction="" />
       <input>
         <soap:body use="literal" />

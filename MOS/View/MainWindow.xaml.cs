@@ -34,27 +34,28 @@ namespace MOS
             new MOS.View.WorkflowWindow().Show();
         }
 
-        private void Button_Click(object sender, RoutedEventArgs e)
+        private void AllocationManagementButton_Click(object sender, RoutedEventArgs e)
         {
             new MOS.View.AllocationManagementWindow().Show();
         }
 
-        private void Button_Click_1(object sender, RoutedEventArgs e)
+        private void TaskStationButton_Click(object sender, RoutedEventArgs e)
         {
             new MOS.View.TaskStationWindow().Show();
         }
 
-        private void Button_Click_2(object sender, RoutedEventArgs e)
+        private void TradeEnquiryButton_Click(object sender, RoutedEventArgs e)
         {
             new MOS.View.TradeEnquiryWindow().Show();
         }
 
-        private void Button_Click_3(object sender, RoutedEventArgs e)
+        private void ExecutionManagementButton_Click(object sender, RoutedEventArgs e)
         {
+            
             new MOS.View.ExecutionManagementWindow().Show();
         }
 
-        private void Button_Click_4(object sender, RoutedEventArgs e)
+        private void TradeBookingButton_Click(object sender, RoutedEventArgs e)
         {
 
             new View.TestWindow().Show();
@@ -62,8 +63,13 @@ namespace MOS
             //MOS.MOSServiceRef.order od = new MOS.MOSServiceRef.MyServiceClient().getOrder();            
         }
 
+        private void ReportButton_Click(object sender, RoutedEventArgs e)
+        {
 
-
+            new View.TestWindow().Show();
+            //Console.WriteLine(new MOS.MOSServiceRef.MyServiceClient().getString());
+            //MOS.MOSServiceRef.order od = new MOS.MOSServiceRef.MyServiceClient().getOrder();            
+        }
 
     }
 }
