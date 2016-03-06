@@ -9,7 +9,9 @@
             <MenuItem Header="_View" Click="MenuItem_Click" />
             <MenuItem Header="_Window" />
             <MenuItem Header="_Help" />
+           
         </Menu>
-        <CheckBox Content="CheckBox" HorizontalAlignment="Left" Margin="5,20,0,0" VerticalAlignment="Top"/>
+        <Button x:Name="button" Content="Button" Width="75"/>
+        <CheckBox Content="CheckBox" HorizontalAlignment="Left" Margin="239,285,0,0" VerticalAlignment="Top"/>
     </Grid>
 </Window>
