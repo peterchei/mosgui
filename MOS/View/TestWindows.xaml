@@ -1,0 +1,25 @@
+﻿<Window x:Class="MOS.View.TestWindows"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MOS.View"
+        mc:Ignorable="d"
+        Title="TestWindows" Height="450" Width="800">
+    <Grid>
+        <Button Click="Button_Click" Name="bt1">
+            <StackPanel Orientation="Horizontal">
+                <Image Source="abc.png" Stretch="Uniform"/>
+                <TextBlock Text="Play Sound"/>
+            </StackPanel>
+        </Button>
+
+        <!-- XAML 2009 -->
+        <StreamGeometry>M 0 0 L 12 8 l 9 12 z
+            <x:Key>
+                <x:Double>10.0</x:Double>
+            </x:Key>
+        </StreamGeometry>
+
+    </Grid>
+</Window>
